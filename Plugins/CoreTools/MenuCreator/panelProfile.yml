@@ -56,7 +56,7 @@ panelProfile:
       material: gold_ingot
       name: <white><glyph:gold_coin> <gradient:#FFE29A:#FFB347>Dinero</gradient>
       lore:
-      - <#E6E8EE>Tienes <#FFD36B>%excellenteconomy_balance_short_money%
+      - <#E6E8EE>Tienes <#FFD36B>%coretools_eco_money%
       flags:
       - HIDE_ATTRIBUTES
       - HIDE_ADDITIONAL_TOOLTIP
@@ -68,7 +68,7 @@ panelProfile:
       material: amethyst_shard
       name: <white><glyph:diamond> <gradient:#FFE29A:#FFB347>Shards</gradient>
       lore:
-      - <#E6E8EE>Tienes <#D89BFF>✦ %excellenteconomy_balance_short_shards%
+      - <#E6E8EE>Tienes <#D89BFF>✦ %coretools_eco_shards%
       - <#9EA3AE>Desbloquean bóvedas, mascotas y más.
       flags:
       - HIDE_ATTRIBUTES

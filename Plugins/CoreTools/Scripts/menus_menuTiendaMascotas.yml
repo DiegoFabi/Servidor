@@ -8,9 +8,9 @@ tmasc_a_pet_griffon_griffon:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_a_pet_griffon_griffon_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Griffon_Griffon true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Grifo</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -22,9 +22,9 @@ tmasc_a_pet_griffon_khonsu:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_a_pet_griffon_khonsu_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Griffon_Khonsu true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Grifo Khonsu</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -36,9 +36,9 @@ tmasc_a_pet_griffon_phoenix:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_a_pet_griffon_phoenix_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Griffon_Phoenix true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Grifo Fénix</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -50,9 +50,9 @@ tmasc_a_pet_griffon_ra:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_a_pet_griffon_ra_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Griffon_Ra true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Grifo Ra</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -64,9 +64,9 @@ tmasc_a_pet_griffon_rockstar:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_a_pet_griffon_rockstar_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Griffon_Rockstar true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Grifo Rockero</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -78,9 +78,9 @@ tmasc_b_pet_necromancer_cat_fire_mage:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_b_pet_necromancer_cat_fire_mage_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Necromancer_Cat_Fire_Mage true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Gato Nigromante de Fuego</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -92,9 +92,9 @@ tmasc_b_pet_necromancer_cat_ice_mage:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_b_pet_necromancer_cat_ice_mage_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Necromancer_Cat_Ice_Mage true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Gato Nigromante de Hielo</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -106,9 +106,9 @@ tmasc_b_pet_necromancer_cat_necromancer:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_b_pet_necromancer_cat_necromancer_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Necromancer_Cat_Necromancer true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Gato Nigromante</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -120,9 +120,9 @@ tmasc_b_pet_necromancer_cat_santa:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_b_pet_necromancer_cat_santa_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Necromancer_Cat_Santa true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Gato Nigromante Navideño</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -134,9 +134,9 @@ tmasc_c_pet_outlaw_cyborg:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_c_pet_outlaw_cyborg_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Outlaw_Cyborg true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Forajido Cíborg</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -148,9 +148,9 @@ tmasc_c_pet_outlaw_officer:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_c_pet_outlaw_officer_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Outlaw_Officer true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Forajido Oficial</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -162,9 +162,9 @@ tmasc_c_pet_outlaw_steampunk:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_c_pet_outlaw_steampunk_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Outlaw_Steampunk true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Forajido Steampunk</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -176,9 +176,9 @@ tmasc_c_pet_outlaw_wild_west:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_c_pet_outlaw_wild_west_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Outlaw_Wild_West true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Forajido del Oeste</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -190,9 +190,9 @@ tmasc_d_pet_samurai_shiba_samurai_bamboo:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_d_pet_samurai_shiba_samurai_bamboo_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Samurai_Shiba_Samurai_Bamboo true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Shiba Samurái de Bambú</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -204,9 +204,9 @@ tmasc_d_pet_samurai_shiba_samurai_new_year:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_d_pet_samurai_shiba_samurai_new_year_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Samurai_Shiba_Samurai_New_Year true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Shiba Samurái de Año Nuevo</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -218,9 +218,9 @@ tmasc_d_pet_samurai_shiba_samurai_pirate:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_d_pet_samurai_shiba_samurai_pirate_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Samurai_Shiba_Samurai_Pirate true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Shiba Samurái Pirata</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -232,9 +232,9 @@ tmasc_d_pet_samurai_shiba_samurai:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_d_pet_samurai_shiba_samurai_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Samurai_Shiba_Samurai true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Shiba Samurái</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -246,9 +246,9 @@ tmasc_e_pet_shark_baby_shark:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_e_pet_shark_baby_shark_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Shark_Baby_Shark true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Tiburón Bebé</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -260,9 +260,9 @@ tmasc_e_pet_shark_chef:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_e_pet_shark_chef_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Shark_Chef true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Tiburón Chef</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -274,9 +274,9 @@ tmasc_e_pet_shark_dragonborn:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_e_pet_shark_dragonborn_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Shark_Dragonborn true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Tiburón Dracónido</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -288,9 +288,9 @@ tmasc_e_pet_shark_oceanic:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_e_pet_shark_oceanic_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.Pet_Shark_Oceanic true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FFE29A:#FFB347>Tiburón Oceánico</gradient> <#C9CDD6>por <#D89BFF>✦ 3000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -302,9 +302,9 @@ tmasc_nocsy_drakonin_fire:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_fire_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=6000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=6000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=6000} @Self'
+  - 'currency{m=remove;c=shards;a=6000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin.fire true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FF8A8A:#C0392B>Drakonin de Fuego</gradient> <#C9CDD6>por <#D89BFF>✦ 6000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -316,9 +316,9 @@ tmasc_nocsy_drakonin_dark:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_dark_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=6000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=6000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=6000} @Self'
+  - 'currency{m=remove;c=shards;a=6000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin.dark true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FF8A8A:#C0392B>Drakonin Oscuro</gradient> <#C9CDD6>por <#D89BFF>✦ 6000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -330,9 +330,9 @@ tmasc_nocsy_drakonin_water:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_water_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=6000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=6000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=6000} @Self'
+  - 'currency{m=remove;c=shards;a=6000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin.water true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FF8A8A:#C0392B>Drakonin de Agua</gradient> <#C9CDD6>por <#D89BFF>✦ 6000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -344,9 +344,9 @@ tmasc_nocsy_drakonin_cloud:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_cloud_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=6000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=6000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=6000} @Self'
+  - 'currency{m=remove;c=shards;a=6000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin.cloud true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FF8A8A:#C0392B>Drakonin de las Nubes</gradient> <#C9CDD6>por <#D89BFF>✦ 6000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -358,9 +358,9 @@ tmasc_nocsy_drakonin_volcanic:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_volcanic_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=6000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=6000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=6000} @Self'
+  - 'currency{m=remove;c=shards;a=6000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin.volcanic true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FF8A8A:#C0392B>Drakonin Volcánico</gradient> <#C9CDD6>por <#D89BFF>✦ 6000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -372,9 +372,9 @@ tmasc_nocsy_drakonin_poison:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_poison_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=6000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=6000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=6000} @Self'
+  - 'currency{m=remove;c=shards;a=6000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin.poison true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FF8A8A:#C0392B>Drakonin Venenoso</gradient> <#C9CDD6>por <#D89BFF>✦ 6000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -386,9 +386,9 @@ tmasc_nocsy_drakonin_forest:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_forest_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=6000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=6000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=6000} @Self'
+  - 'currency{m=remove;c=shards;a=6000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin.forest true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FF8A8A:#C0392B>Drakonin del Bosque</gradient> <#C9CDD6>por <#D89BFF>✦ 6000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -400,9 +400,9 @@ tmasc_nocsy_drakonin_night:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_night_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=6000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=6000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=6000} @Self'
+  - 'currency{m=remove;c=shards;a=6000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin.night true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#FF8A8A:#C0392B>Drakonin Nocturno</gradient> <#C9CDD6>por <#D89BFF>✦ 6000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -414,9 +414,9 @@ tmasc_nocsy_drakonin_baby_fire:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_baby_fire_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin_baby.fire true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#9FE8FF:#4FB3D9>Drakonin Bebé de Fuego</gradient> <#C9CDD6>por <#D89BFF>✦ 3500<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -428,9 +428,9 @@ tmasc_nocsy_drakonin_baby_dark:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_baby_dark_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin_baby.dark true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#9FE8FF:#4FB3D9>Drakonin Bebé Oscuro</gradient> <#C9CDD6>por <#D89BFF>✦ 3500<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -442,9 +442,9 @@ tmasc_nocsy_drakonin_baby_water:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_baby_water_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin_baby.water true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#9FE8FF:#4FB3D9>Drakonin Bebé de Agua</gradient> <#C9CDD6>por <#D89BFF>✦ 3500<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -456,9 +456,9 @@ tmasc_nocsy_drakonin_baby_cloud:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_baby_cloud_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin_baby.cloud true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#9FE8FF:#4FB3D9>Drakonin Bebé de las Nubes</gradient> <#C9CDD6>por <#D89BFF>✦ 3500<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -470,9 +470,9 @@ tmasc_nocsy_drakonin_baby_volcanic:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_baby_volcanic_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin_baby.volcanic true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#9FE8FF:#4FB3D9>Drakonin Bebé Volcánico</gradient> <#C9CDD6>por <#D89BFF>✦ 3500<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -484,9 +484,9 @@ tmasc_nocsy_drakonin_baby_poison:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_baby_poison_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin_baby.poison true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#9FE8FF:#4FB3D9>Drakonin Bebé Venenoso</gradient> <#C9CDD6>por <#D89BFF>✦ 3500<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -498,9 +498,9 @@ tmasc_nocsy_drakonin_baby_forest:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_baby_forest_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin_baby.forest true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#9FE8FF:#4FB3D9>Drakonin Bebé del Bosque</gradient> <#C9CDD6>por <#D89BFF>✦ 3500<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -512,9 +512,9 @@ tmasc_nocsy_drakonin_baby_night:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_nocsy_drakonin_baby_night_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.nocsy_drakonin_baby.night true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#9FE8FF:#4FB3D9>Drakonin Bebé Nocturno</gradient> <#C9CDD6>por <#D89BFF>✦ 3500<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -526,9 +526,9 @@ tmasc_horse_pegasus:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_horse_pegasus_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=8000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=8000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=8000} @Self'
+  - 'currency{m=remove;c=shards;a=8000} @Self'
   - 'command{c="lp user {caster_name} permission set skin.horse_pegasus true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#D9B3FF:#8E44AD>Pegaso</gradient> <#C9CDD6>por <#D89BFF>✦ 8000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -540,9 +540,9 @@ tmasc_horse_spartan:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_horse_spartan_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=8000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=8000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=8000} @Self'
+  - 'currency{m=remove;c=shards;a=8000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.horse_spartan true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#D9B3FF:#8E44AD>Caballo Espartano</gradient> <#C9CDD6>por <#D89BFF>✦ 8000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -554,9 +554,9 @@ tmasc_kitsune_normal:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_kitsune_normal_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=8000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=8000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=8000} @Self'
+  - 'currency{m=remove;c=shards;a=8000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.kitsune_normal true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#D9B3FF:#8E44AD>Kitsune</gradient> <#C9CDD6>por <#D89BFF>✦ 8000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -568,9 +568,9 @@ tmasc_phantom_ghost:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_phantom_ghost_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=8000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=8000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=8000} @Self'
+  - 'currency{m=remove;c=shards;a=8000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.phantom_ghost true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#D9B3FF:#8E44AD>Fantasma Espectral</gradient> <#C9CDD6>por <#D89BFF>✦ 8000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -582,9 +582,9 @@ tmasc_phoenix_flame:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_phoenix_flame_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=8000} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=8000} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=8000} @Self'
+  - 'currency{m=remove;c=shards;a=8000} @Self'
   - 'command{c="lp user {caster_name} permission set mcpet.phoenix_flame true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#D9B3FF:#8E44AD>Fénix</gradient> <#C9CDD6>por <#D89BFF>✦ 8000<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'
@@ -596,9 +596,9 @@ tmasc_witchcat:
   - 'command{c="mcpets";runas=player} @Self'
 tmasc_witchcat_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4500} falseElse tmasc_sin_shards'
+  - 'currency{m=check;c=shards;a=4500} falseElse tmasc_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4500} @Self'
+  - 'currency{m=remove;c=shards;a=4500} @Self'
   - 'command{c="lp user {caster_name} permission set mcpets.witchcat true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Mascotas</bold> <dark_gray>» <#C9CDD6>Has adoptado a <gradient:#D9B3FF:#8E44AD>Gato de Bruja</gradient> <#C9CDD6>por <#D89BFF>✦ 4500<#C9CDD6>. Invócala en <#FFD36B>/mcpets"} @Self'

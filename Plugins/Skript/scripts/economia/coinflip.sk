@@ -2,9 +2,9 @@
 #  coinflip.sk - Apuestas Coinflip 1 vs 1
 #  Requiere: Skript 2.10+ (tags MiniMessage) y Vault
 #
-#  Economia: ExcellentEconomy "money" (es la moneda de Vault en
-#  ExcellentEconomy/config.yml), asi que "player's balance" lee y
-#  modifica ExcellentEconomy money directamente.
+#  Economia: CoreTools "money" (es la moneda de Vault en
+#  CoreTools/economy.yml), asi que "player's balance" lee y
+#  modifica la moneda money de CoreTools directamente.
 #
 #  Uso:
 #    /cf                       -> menu con montos (500/1000/2000/3000/5000/aleatorio)

@@ -1,6 +1,6 @@
 # ============================================================
 #  reto_clicks.sk - Reto de Clicks 1v1
-#  Requiere: Skript 2.10+ y Vault (money de ExcellentEconomy)
+#  Requiere: Skript 2.10+ y Vault (money de CoreTools)
 #
 #  /retoclicks <jugador>   -> reta a un jugador (apuesta al azar 1000-5000)
 #  /retoclicks aceptar | rechazar

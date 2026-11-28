@@ -271,7 +271,7 @@ function evVictoria():
         else if {_i} is 3:
             set {_premio} to 1500
             set {_linea} to "<#D49A6A>   3º %{_n}%"
-        execute console command "eco give %{_n}% %{_premio}% -sf"
+        execute console command "core-economy give money %{_premio}% %{_n}%"
         if {_i} <= 3:
             set {_dmg} to round({-ev::dano::%loop-value%})
             send formatted "%{_linea}% <#7E848F>— %{_dmg}% de daño (%{_pct}%%%) <#7FFF9E>+%{_premio}% monedas" to all players

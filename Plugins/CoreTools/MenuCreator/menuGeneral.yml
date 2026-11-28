@@ -121,8 +121,8 @@ menuMain:
       lore:
       - '<#7C8291>Tu Personaje'
       - ''
-      - ' <white><glyph:essential_icons_coins></white> <#9EA3AE>Moneda <dark_gray>» <#FFD36B>%excellenteconomy_balance_short_money%'
-      - ' <white><glyph:essential_icons_diamond></white> <#9EA3AE>Shards <dark_gray>» <#D89BFF>%excellenteconomy_balance_short_shards%'
+      - ' <white><glyph:essential_icons_coins></white> <#9EA3AE>Moneda <dark_gray>» <#FFD36B>%coretools_eco_money%'
+      - ' <white><glyph:essential_icons_diamond></white> <#9EA3AE>Shards <dark_gray>» <#D89BFF>%coretools_eco_shards%'
       - ' <white><glyph:essential_icons_helmet></white> <#9EA3AE>Clase <dark_gray>» <#FFD36B>%coretools_var_player_clase_nombre%'
       - ''
       - '<#C9CDD6>Tu equipo, estadísticas, rango,'

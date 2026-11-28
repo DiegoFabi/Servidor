@@ -275,12 +275,11 @@ disable_chicken_passengers:
 # This used to get the symbol of the currency used in internal placeholders.
 # Internal currencies are added automatically.
 currency_symbols:
-  vault: '$'
+  vault: '€'
   playerpoints: '$'
   xconomy: '$'
-  coinsengine-coins: '$'
-  coinsengine-money: '$'
-  coinsengine-shards: '✦'
+  money: '€'
+  shards: '✦'
 
 # This is used to remove unwanted characters from some lores.
 # Currently, the only supported placeholder is {item_name_clean_<id>}.

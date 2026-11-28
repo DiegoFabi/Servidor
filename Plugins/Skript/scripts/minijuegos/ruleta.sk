@@ -1,6 +1,6 @@
 # ============================================================
 #  ruleta.sk - Ruleta de eventos (cada 12 horas + comandos admin)
-#  Requiere: Skript 2.10+ y Vault (money de ExcellentEconomy)
+#  Requiere: Skript 2.10+ y Vault (money de CoreTools)
 #  Recursos: Nexo/pack/external_packs/Ruleta (fuente con los fotogramas) y el sonido
 #            "nexo:ruleta.spin" (Nexo/sounds.yml)
 #

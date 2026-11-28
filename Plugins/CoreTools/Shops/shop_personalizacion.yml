@@ -1,5 +1,5 @@
 # Tiendas del menu Personalizacion (menuPersonalizacion).
-# Precios: muebles en Shards (ExcellentEconomy, clave CoreTools coinsengine-shards).
+# Precios: muebles en Shards (moneda "shards" de CoreTools).
 # Items de Nexo: source nexo + id.
 # Abrir: /core-shops shop_muebles <jugador>
 # Categorías: Sala de estar, Cottage Core, Mercado medieval y Taberna.
@@ -144,7 +144,7 @@ shop_muebles:
     quick_buy: 1
   bottom_display_lore:
   - ''
-  - '<white><glyph:diamond> <#E6E8EE>Precio: <#D89BFF>✦ {money_sell_coinsengine-shards} Shards'
+  - '<white><glyph:diamond> <#E6E8EE>Precio: <#D89BFF>✦ {money_sell_shards} Shards'
   - <white><glyph:treasure> <#E6E8EE>Mueble colocable y rotable
   - ''
   - <white><glyph:raton_izq> <#7FB2FF>Clic para elegir cantidad y comprar
@@ -231,7 +231,7 @@ shop_muebles:
         slots:
         - 16
         name: <#C9CDD6>Poner <white>64
-      sell_coinsengine-shards:
+      sell_shards:
         location: top
         source: vanilla
         material: DIAMOND
@@ -240,7 +240,7 @@ shop_muebles:
         - HIDE_ATTRIBUTES
         slots:
         - 29
-        name: <#7FFF9E>Comprar por <#D89BFF>✦ {money_sell_coinsengine-shards}
+        name: <#7FFF9E>Comprar por <#D89BFF>✦ {money_sell_shards}
       back_to_category:
         location: top
         source: vanilla
@@ -402,7 +402,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairblack
@@ -417,7 +417,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairwhite
@@ -432,7 +432,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairred
@@ -447,7 +447,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairgreen
@@ -462,7 +462,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairorange
@@ -477,7 +477,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairyellow
@@ -492,7 +492,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairblue
@@ -507,7 +507,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairgray
@@ -522,7 +522,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairpink
@@ -537,7 +537,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: comfortablechairbeige
@@ -552,7 +552,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchblack
@@ -567,7 +567,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchwhite
@@ -582,7 +582,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchred
@@ -597,7 +597,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchgreen
@@ -612,7 +612,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchyellow
@@ -627,7 +627,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchorange
@@ -642,7 +642,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchblue
@@ -657,7 +657,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchpink
@@ -672,7 +672,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchbeige
@@ -687,7 +687,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: doublecouchgray
@@ -702,7 +702,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchblack
@@ -717,7 +717,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchwhite
@@ -732,7 +732,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchblue
@@ -747,7 +747,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchred
@@ -762,7 +762,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchyellow
@@ -777,7 +777,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchorange
@@ -792,7 +792,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchgreen
@@ -807,7 +807,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchgray
@@ -822,7 +822,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchpink
@@ -837,7 +837,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: lcouchbeige
@@ -852,7 +852,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: rockingchair
@@ -867,7 +867,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: rockingchairdark
@@ -882,7 +882,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchblack
@@ -897,7 +897,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchwhite
@@ -912,7 +912,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchred
@@ -927,7 +927,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchgreen
@@ -942,7 +942,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchyellow
@@ -957,7 +957,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchorange
@@ -972,7 +972,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchblue
@@ -987,7 +987,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchpink
@@ -1002,7 +1002,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchgray
@@ -1017,7 +1017,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: singlecouchbeige
@@ -1032,7 +1032,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairblack
@@ -1047,7 +1047,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairwhite
@@ -1062,7 +1062,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairyellow
@@ -1077,7 +1077,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairred
@@ -1092,7 +1092,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairgreen
@@ -1107,7 +1107,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairorange
@@ -1122,7 +1122,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairblue
@@ -1137,7 +1137,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairpink
@@ -1152,7 +1152,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairgray
@@ -1167,7 +1167,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallchairbeige
@@ -1182,7 +1182,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: woodenchair
@@ -1197,7 +1197,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: woodenchairdark
@@ -1212,7 +1212,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: 2shelftable
@@ -1227,7 +1227,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: 2shelftabledark
@@ -1242,7 +1242,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: airconditionerwhite
@@ -1257,7 +1257,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: airconditionerblack
@@ -1272,7 +1272,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: aquariumblack
@@ -1287,7 +1287,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: aquariumwhite
@@ -1302,7 +1302,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bookshelfwooden
@@ -1317,7 +1317,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bookshelfdark
@@ -1332,7 +1332,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bookshelfwhite
@@ -1347,7 +1347,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bookshelfblack
@@ -1362,7 +1362,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: ceilingfanwhite
@@ -1377,7 +1377,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: ceilingfanblack
@@ -1392,7 +1392,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: coffeetable
@@ -1407,7 +1407,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: coffeetabledark
@@ -1422,7 +1422,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: coffeetableblack
@@ -1437,7 +1437,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: coffeetablewhite
@@ -1452,7 +1452,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtainblack
@@ -1467,7 +1467,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtainwhite
@@ -1482,7 +1482,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtainred
@@ -1497,7 +1497,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtaingreen
@@ -1512,7 +1512,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtainyellow
@@ -1527,7 +1527,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtainorange
@@ -1542,7 +1542,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtainblue
@@ -1557,7 +1557,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtainpink
@@ -1572,7 +1572,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtaingray
@@ -1587,7 +1587,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: curtainbeige
@@ -1602,7 +1602,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: desk
@@ -1617,7 +1617,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: deskdark
@@ -1632,7 +1632,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: floorlampwooden
@@ -1647,7 +1647,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: floorlampblack
@@ -1662,7 +1662,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: floorlampwhite
@@ -1677,7 +1677,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: flowerpot
@@ -1692,7 +1692,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: flowerpotdark
@@ -1707,7 +1707,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: flowerpotblack
@@ -1722,7 +1722,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: flowerpotwhite
@@ -1737,7 +1737,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: glasstable
@@ -1752,7 +1752,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: glasstabledark
@@ -1767,7 +1767,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: glasstableblack
@@ -1782,7 +1782,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: glasstablewhite
@@ -1797,7 +1797,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: grandfatherclock
@@ -1812,7 +1812,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: grandfatherclockdark
@@ -1827,7 +1827,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: livingroomchandeliergold
@@ -1842,7 +1842,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: livingroomchandelierblack
@@ -1857,7 +1857,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetblack
@@ -1872,7 +1872,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetwhite
@@ -1887,7 +1887,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetred
@@ -1902,7 +1902,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetgreen
@@ -1917,7 +1917,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetyellow
@@ -1932,7 +1932,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetorange
@@ -1947,7 +1947,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetblue
@@ -1962,7 +1962,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetpink
@@ -1977,7 +1977,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetgray
@@ -1992,7 +1992,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longcarpetbeige
@@ -2007,7 +2007,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longtable
@@ -2022,7 +2022,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longtablewhite
@@ -2037,7 +2037,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longtabledark
@@ -2052,7 +2052,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: longtableblack
@@ -2067,7 +2067,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetblack
@@ -2082,7 +2082,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetwhite
@@ -2097,7 +2097,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetred
@@ -2112,7 +2112,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetyellow
@@ -2127,7 +2127,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetgreen
@@ -2142,7 +2142,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetblue
@@ -2157,7 +2157,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetorange
@@ -2172,7 +2172,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetpink
@@ -2187,7 +2187,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetgray
@@ -2202,7 +2202,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: mediumcarpetbeige
@@ -2217,7 +2217,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: radiowooden
@@ -2232,7 +2232,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: radioblack
@@ -2247,7 +2247,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetblack
@@ -2262,7 +2262,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetwhite
@@ -2277,7 +2277,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetred
@@ -2292,7 +2292,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetyellow
@@ -2307,7 +2307,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetgreen
@@ -2322,7 +2322,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetorange
@@ -2337,7 +2337,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetblue
@@ -2352,7 +2352,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetpink
@@ -2367,7 +2367,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetgray
@@ -2382,7 +2382,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smallcarpetbeige
@@ -2397,7 +2397,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smalltable
@@ -2412,7 +2412,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: smalltabledark
@@ -2427,7 +2427,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: tv
@@ -2442,7 +2442,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: tvspeaker
@@ -2457,7 +2457,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: tvstand
@@ -2472,7 +2472,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: tvstandblack
@@ -2487,7 +2487,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: wallclockblack
@@ -2502,7 +2502,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: wallclockwooden
@@ -2519,7 +2519,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_cookie_jar
@@ -2534,7 +2534,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_crop_marker_beet
@@ -2549,7 +2549,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_crop_marker_carrot
@@ -2564,7 +2564,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_crop_marker_potato
@@ -2579,7 +2579,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_crop_marker_wheat
@@ -2594,7 +2594,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_cutting_board_bread
@@ -2609,7 +2609,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_cutting_board_carrot
@@ -2624,7 +2624,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_cutting_board_potato
@@ -2639,7 +2639,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_diagonal_hoe
@@ -2654,7 +2654,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_diagonal_ladder
@@ -2669,7 +2669,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_diagonal_rake
@@ -2684,7 +2684,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_diagonal_shovel
@@ -2699,7 +2699,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_allium
@@ -2714,7 +2714,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_azure_bluet
@@ -2729,7 +2729,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_blue_orchid
@@ -2744,7 +2744,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_blue
@@ -2759,7 +2759,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_cornflower
@@ -2774,7 +2774,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_dandelion
@@ -2789,7 +2789,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_empty
@@ -2804,7 +2804,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_lily_of_the_valley
@@ -2819,7 +2819,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_orange_tulip
@@ -2834,7 +2834,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_orange
@@ -2849,7 +2849,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_oxeye_daisy
@@ -2864,7 +2864,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_pink_tulip
@@ -2879,7 +2879,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_pink
@@ -2894,7 +2894,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_poppy
@@ -2909,7 +2909,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_red_tulip
@@ -2924,7 +2924,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_red
@@ -2939,7 +2939,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_white_tulip
@@ -2954,7 +2954,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_flower_box_white
@@ -2969,7 +2969,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_grandfather_clock
@@ -2984,7 +2984,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_hanging_apron_brown
@@ -2999,7 +2999,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_hanging_apron_green
@@ -3014,7 +3014,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_hanging_apron_red
@@ -3029,7 +3029,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_hanging_apron_white
@@ -3044,7 +3044,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_hanging_farmer_hat
@@ -3059,7 +3059,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_hanging_ivy
@@ -3074,7 +3074,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_kitchen_jar_1_2
@@ -3089,7 +3089,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_kitchen_jar_1_3
@@ -3104,7 +3104,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_kitchen_jar_1_4
@@ -3119,7 +3119,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_kitchen_jar_1
@@ -3134,7 +3134,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_kitchen_jar_2_1
@@ -3149,7 +3149,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_kitchen_jar_2_2
@@ -3164,7 +3164,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_kitchen_jar_2_3
@@ -3179,7 +3179,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_kitchen_jar_2
@@ -3194,7 +3194,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bs_lawn_chair_blue
@@ -3209,7 +3209,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bs_lawn_chair_green
@@ -3224,7 +3224,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bs_lawn_chair_orange
@@ -3239,7 +3239,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bs_lawn_chair_pink
@@ -3254,7 +3254,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bs_lawn_chair_white
@@ -3269,7 +3269,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bs_lawn_chair_yellow
@@ -3284,7 +3284,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_loaf_of_bread
@@ -3299,7 +3299,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_mailbox_blue
@@ -3314,7 +3314,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_mailbox_green
@@ -3329,7 +3329,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_mailbox_orange
@@ -3344,7 +3344,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_mailbox_pink
@@ -3359,7 +3359,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_mailbox_white
@@ -3374,7 +3374,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_mailbox_yellow
@@ -3389,7 +3389,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_plate_single
@@ -3404,7 +3404,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_plates_stacked_messy
@@ -3419,7 +3419,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_plates_stacked_neat
@@ -3434,7 +3434,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_pumpkin_pie
@@ -3449,7 +3449,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 150
+            shards: 150
         display:
           source: nexo
           id: bs_rocking_chair
@@ -3464,7 +3464,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_tea_kettle
@@ -3479,7 +3479,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_vintage_lamp_floor
@@ -3494,7 +3494,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_vintage_lamp_wall
@@ -3509,7 +3509,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_wall_clock
@@ -3524,7 +3524,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_wheelbarrow
@@ -3539,7 +3539,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_wind_chimes
@@ -3554,7 +3554,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: bs_wind_direction_indicator
@@ -3571,7 +3571,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_bulletin_board
@@ -3586,7 +3586,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_bulletin_board_small
@@ -3601,7 +3601,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_bulletin_board_wall
@@ -3616,7 +3616,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_chalk_sign
@@ -3631,7 +3631,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_chalk_sign_hanging
@@ -3646,7 +3646,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_chest
@@ -3661,7 +3661,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_chest_open
@@ -3676,7 +3676,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_coins_1
@@ -3691,7 +3691,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_coins_2
@@ -3706,7 +3706,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_coins_3
@@ -3721,7 +3721,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_crate_bread
@@ -3736,7 +3736,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_crate_carrots
@@ -3751,7 +3751,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_crate_display_bread
@@ -3766,7 +3766,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_crate_display_carrots
@@ -3781,7 +3781,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_crate_display_empty
@@ -3796,7 +3796,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_crate_empty
@@ -3811,7 +3811,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_crate_stack
@@ -3826,7 +3826,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_papers_hanging_1
@@ -3841,7 +3841,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_papers_hanging_2
@@ -3856,7 +3856,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_papers_hanging_3
@@ -3871,7 +3871,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_sack
@@ -3886,7 +3886,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_shipping_crate
@@ -3901,7 +3901,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_shipping_crate_triple_stack
@@ -3916,7 +3916,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_streamer_post
@@ -3931,7 +3931,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_streamers_hanging
@@ -3946,7 +3946,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_wagon
@@ -3961,7 +3961,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_wagon_full
@@ -3976,7 +3976,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_canopy_flat
@@ -3991,7 +3991,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_canopy_sloped
@@ -4006,7 +4006,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 120
+            shards: 120
         display:
           source: nexo
           id: w6_shop_cart
@@ -4023,7 +4023,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_counter
@@ -4038,7 +4038,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_counter2
@@ -4053,7 +4053,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_counter_angle
@@ -4068,7 +4068,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_windows
@@ -4083,7 +4083,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_windows_double
@@ -4098,7 +4098,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_stool
@@ -4113,7 +4113,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_table
@@ -4128,7 +4128,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_big_table
@@ -4143,7 +4143,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_bench
@@ -4158,7 +4158,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_shelf
@@ -4173,7 +4173,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_shelf2
@@ -4188,7 +4188,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_shelf3
@@ -4203,7 +4203,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_bottom_shelf
@@ -4218,7 +4218,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_hanging_shelf
@@ -4233,7 +4233,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_bread
@@ -4248,7 +4248,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_hanging_mugs
@@ -4263,7 +4263,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_keg_support
@@ -4278,7 +4278,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_keg_support_double
@@ -4293,7 +4293,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_keg
@@ -4308,7 +4308,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_keg2
@@ -4323,7 +4323,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_green_bottle
@@ -4338,7 +4338,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_brown_bottle
@@ -4353,7 +4353,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_blue_bottle
@@ -4368,7 +4368,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_red_bottle
@@ -4383,7 +4383,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_small_green_bottle
@@ -4398,7 +4398,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_candle_red_bottle
@@ -4413,7 +4413,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_candle_green_bottle
@@ -4428,7 +4428,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_candle
@@ -4443,7 +4443,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_basket_apple
@@ -4458,7 +4458,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_big_keg
@@ -4473,7 +4473,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_big_keg2
@@ -4488,7 +4488,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_mug
@@ -4503,7 +4503,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_mug2
@@ -4518,7 +4518,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_multiple_bottles
@@ -4533,7 +4533,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_pile_bottles
@@ -4548,7 +4548,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_mural_shelf
@@ -4563,7 +4563,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_egg_jar
@@ -4578,7 +4578,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_plate1
@@ -4593,7 +4593,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_plate2
@@ -4608,7 +4608,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_plate3
@@ -4623,7 +4623,7 @@ shop_muebles:
           after_buy_script: ''
         prices:
           sell:
-            coinsengine-shards: 140
+            shards: 140
         display:
           source: nexo
           id: tavern_mural_beam

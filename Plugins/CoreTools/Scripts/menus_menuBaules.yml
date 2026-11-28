@@ -1268,9 +1268,9 @@ baul_cerrado_45:
 
 baul_comprar_2:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=100} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=100} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=100} @Self'
+  - 'currency{m=remove;c=shards;a=100} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.2 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #2 <#C9CDD6>por <#D89BFF>✦ 100<#C9CDD6>."} @Self'
@@ -1279,9 +1279,9 @@ baul_comprar_2:
 baul_comprar_3:
   Conditions:
   - 'Permission{p=axvaults.vault.2} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=150} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=150} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=150} @Self'
+  - 'currency{m=remove;c=shards;a=150} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.3 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #3 <#C9CDD6>por <#D89BFF>✦ 150<#C9CDD6>."} @Self'
@@ -1290,9 +1290,9 @@ baul_comprar_3:
 baul_comprar_4:
   Conditions:
   - 'Permission{p=axvaults.vault.3} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=200} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=200} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=200} @Self'
+  - 'currency{m=remove;c=shards;a=200} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.4 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #4 <#C9CDD6>por <#D89BFF>✦ 200<#C9CDD6>."} @Self'
@@ -1301,9 +1301,9 @@ baul_comprar_4:
 baul_comprar_5:
   Conditions:
   - 'Permission{p=axvaults.vault.4} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=250} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=250} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=250} @Self'
+  - 'currency{m=remove;c=shards;a=250} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.5 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #5 <#C9CDD6>por <#D89BFF>✦ 250<#C9CDD6>."} @Self'
@@ -1312,9 +1312,9 @@ baul_comprar_5:
 baul_comprar_6:
   Conditions:
   - 'Permission{p=axvaults.vault.5} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=300} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=300} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=300} @Self'
+  - 'currency{m=remove;c=shards;a=300} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.6 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #6 <#C9CDD6>por <#D89BFF>✦ 300<#C9CDD6>."} @Self'
@@ -1323,9 +1323,9 @@ baul_comprar_6:
 baul_comprar_7:
   Conditions:
   - 'Permission{p=axvaults.vault.6} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=350} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=350} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=350} @Self'
+  - 'currency{m=remove;c=shards;a=350} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.7 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #7 <#C9CDD6>por <#D89BFF>✦ 350<#C9CDD6>."} @Self'
@@ -1334,9 +1334,9 @@ baul_comprar_7:
 baul_comprar_8:
   Conditions:
   - 'Permission{p=axvaults.vault.7} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=400} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=400} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=400} @Self'
+  - 'currency{m=remove;c=shards;a=400} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.8 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #8 <#C9CDD6>por <#D89BFF>✦ 400<#C9CDD6>."} @Self'
@@ -1345,9 +1345,9 @@ baul_comprar_8:
 baul_comprar_9:
   Conditions:
   - 'Permission{p=axvaults.vault.8} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=450} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=450} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=450} @Self'
+  - 'currency{m=remove;c=shards;a=450} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.9 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #9 <#C9CDD6>por <#D89BFF>✦ 450<#C9CDD6>."} @Self'
@@ -1356,9 +1356,9 @@ baul_comprar_9:
 baul_comprar_10:
   Conditions:
   - 'Permission{p=axvaults.vault.9} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=500} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=500} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=500} @Self'
+  - 'currency{m=remove;c=shards;a=500} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.10 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #10 <#C9CDD6>por <#D89BFF>✦ 500<#C9CDD6>."} @Self'
@@ -1367,9 +1367,9 @@ baul_comprar_10:
 baul_comprar_11:
   Conditions:
   - 'Permission{p=axvaults.vault.10} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=550} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=550} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=550} @Self'
+  - 'currency{m=remove;c=shards;a=550} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.11 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #11 <#C9CDD6>por <#D89BFF>✦ 550<#C9CDD6>."} @Self'
@@ -1378,9 +1378,9 @@ baul_comprar_11:
 baul_comprar_12:
   Conditions:
   - 'Permission{p=axvaults.vault.11} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=600} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=600} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=600} @Self'
+  - 'currency{m=remove;c=shards;a=600} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.12 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #12 <#C9CDD6>por <#D89BFF>✦ 600<#C9CDD6>."} @Self'
@@ -1389,9 +1389,9 @@ baul_comprar_12:
 baul_comprar_13:
   Conditions:
   - 'Permission{p=axvaults.vault.12} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=650} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=650} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=650} @Self'
+  - 'currency{m=remove;c=shards;a=650} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.13 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #13 <#C9CDD6>por <#D89BFF>✦ 650<#C9CDD6>."} @Self'
@@ -1400,9 +1400,9 @@ baul_comprar_13:
 baul_comprar_14:
   Conditions:
   - 'Permission{p=axvaults.vault.13} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=700} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=700} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=700} @Self'
+  - 'currency{m=remove;c=shards;a=700} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.14 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #14 <#C9CDD6>por <#D89BFF>✦ 700<#C9CDD6>."} @Self'
@@ -1411,9 +1411,9 @@ baul_comprar_14:
 baul_comprar_15:
   Conditions:
   - 'Permission{p=axvaults.vault.14} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=750} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=750} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=750} @Self'
+  - 'currency{m=remove;c=shards;a=750} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.15 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #15 <#C9CDD6>por <#D89BFF>✦ 750<#C9CDD6>."} @Self'
@@ -1422,9 +1422,9 @@ baul_comprar_15:
 baul_comprar_16:
   Conditions:
   - 'Permission{p=axvaults.vault.15} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=800} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=800} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=800} @Self'
+  - 'currency{m=remove;c=shards;a=800} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.16 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #16 <#C9CDD6>por <#D89BFF>✦ 800<#C9CDD6>."} @Self'
@@ -1433,9 +1433,9 @@ baul_comprar_16:
 baul_comprar_17:
   Conditions:
   - 'Permission{p=axvaults.vault.16} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=850} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=850} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=850} @Self'
+  - 'currency{m=remove;c=shards;a=850} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.17 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #17 <#C9CDD6>por <#D89BFF>✦ 850<#C9CDD6>."} @Self'
@@ -1444,9 +1444,9 @@ baul_comprar_17:
 baul_comprar_18:
   Conditions:
   - 'Permission{p=axvaults.vault.17} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=900} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=900} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=900} @Self'
+  - 'currency{m=remove;c=shards;a=900} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.18 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #18 <#C9CDD6>por <#D89BFF>✦ 900<#C9CDD6>."} @Self'
@@ -1455,9 +1455,9 @@ baul_comprar_18:
 baul_comprar_19:
   Conditions:
   - 'Permission{p=axvaults.vault.18} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=950} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=950} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=950} @Self'
+  - 'currency{m=remove;c=shards;a=950} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.19 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #19 <#C9CDD6>por <#D89BFF>✦ 950<#C9CDD6>."} @Self'
@@ -1466,9 +1466,9 @@ baul_comprar_19:
 baul_comprar_20:
   Conditions:
   - 'Permission{p=axvaults.vault.19} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1000} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1000} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1000} @Self'
+  - 'currency{m=remove;c=shards;a=1000} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.20 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #20 <#C9CDD6>por <#D89BFF>✦ 1000<#C9CDD6>."} @Self'
@@ -1477,9 +1477,9 @@ baul_comprar_20:
 baul_comprar_21:
   Conditions:
   - 'Permission{p=axvaults.vault.20} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1050} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1050} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1050} @Self'
+  - 'currency{m=remove;c=shards;a=1050} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.21 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #21 <#C9CDD6>por <#D89BFF>✦ 1050<#C9CDD6>."} @Self'
@@ -1488,9 +1488,9 @@ baul_comprar_21:
 baul_comprar_22:
   Conditions:
   - 'Permission{p=axvaults.vault.21} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1100} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1100} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1100} @Self'
+  - 'currency{m=remove;c=shards;a=1100} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.22 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #22 <#C9CDD6>por <#D89BFF>✦ 1100<#C9CDD6>."} @Self'
@@ -1499,9 +1499,9 @@ baul_comprar_22:
 baul_comprar_23:
   Conditions:
   - 'Permission{p=axvaults.vault.22} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1150} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1150} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1150} @Self'
+  - 'currency{m=remove;c=shards;a=1150} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.23 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #23 <#C9CDD6>por <#D89BFF>✦ 1150<#C9CDD6>."} @Self'
@@ -1510,9 +1510,9 @@ baul_comprar_23:
 baul_comprar_24:
   Conditions:
   - 'Permission{p=axvaults.vault.23} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1200} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1200} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1200} @Self'
+  - 'currency{m=remove;c=shards;a=1200} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.24 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #24 <#C9CDD6>por <#D89BFF>✦ 1200<#C9CDD6>."} @Self'
@@ -1521,9 +1521,9 @@ baul_comprar_24:
 baul_comprar_25:
   Conditions:
   - 'Permission{p=axvaults.vault.24} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1250} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1250} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1250} @Self'
+  - 'currency{m=remove;c=shards;a=1250} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.25 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #25 <#C9CDD6>por <#D89BFF>✦ 1250<#C9CDD6>."} @Self'
@@ -1532,9 +1532,9 @@ baul_comprar_25:
 baul_comprar_26:
   Conditions:
   - 'Permission{p=axvaults.vault.25} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1300} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1300} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1300} @Self'
+  - 'currency{m=remove;c=shards;a=1300} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.26 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #26 <#C9CDD6>por <#D89BFF>✦ 1300<#C9CDD6>."} @Self'
@@ -1543,9 +1543,9 @@ baul_comprar_26:
 baul_comprar_27:
   Conditions:
   - 'Permission{p=axvaults.vault.26} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1350} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1350} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1350} @Self'
+  - 'currency{m=remove;c=shards;a=1350} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.27 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #27 <#C9CDD6>por <#D89BFF>✦ 1350<#C9CDD6>."} @Self'
@@ -1554,9 +1554,9 @@ baul_comprar_27:
 baul_comprar_28:
   Conditions:
   - 'Permission{p=axvaults.vault.27} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1400} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1400} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1400} @Self'
+  - 'currency{m=remove;c=shards;a=1400} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.28 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #28 <#C9CDD6>por <#D89BFF>✦ 1400<#C9CDD6>."} @Self'
@@ -1565,9 +1565,9 @@ baul_comprar_28:
 baul_comprar_29:
   Conditions:
   - 'Permission{p=axvaults.vault.28} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1450} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1450} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1450} @Self'
+  - 'currency{m=remove;c=shards;a=1450} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.29 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #29 <#C9CDD6>por <#D89BFF>✦ 1450<#C9CDD6>."} @Self'
@@ -1576,9 +1576,9 @@ baul_comprar_29:
 baul_comprar_30:
   Conditions:
   - 'Permission{p=axvaults.vault.29} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1500} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1500} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1500} @Self'
+  - 'currency{m=remove;c=shards;a=1500} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.30 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #30 <#C9CDD6>por <#D89BFF>✦ 1500<#C9CDD6>."} @Self'
@@ -1587,9 +1587,9 @@ baul_comprar_30:
 baul_comprar_31:
   Conditions:
   - 'Permission{p=axvaults.vault.30} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1550} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1550} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1550} @Self'
+  - 'currency{m=remove;c=shards;a=1550} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.31 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #31 <#C9CDD6>por <#D89BFF>✦ 1550<#C9CDD6>."} @Self'
@@ -1598,9 +1598,9 @@ baul_comprar_31:
 baul_comprar_32:
   Conditions:
   - 'Permission{p=axvaults.vault.31} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1600} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1600} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1600} @Self'
+  - 'currency{m=remove;c=shards;a=1600} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.32 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #32 <#C9CDD6>por <#D89BFF>✦ 1600<#C9CDD6>."} @Self'
@@ -1609,9 +1609,9 @@ baul_comprar_32:
 baul_comprar_33:
   Conditions:
   - 'Permission{p=axvaults.vault.32} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1650} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1650} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1650} @Self'
+  - 'currency{m=remove;c=shards;a=1650} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.33 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #33 <#C9CDD6>por <#D89BFF>✦ 1650<#C9CDD6>."} @Self'
@@ -1620,9 +1620,9 @@ baul_comprar_33:
 baul_comprar_34:
   Conditions:
   - 'Permission{p=axvaults.vault.33} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1700} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1700} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1700} @Self'
+  - 'currency{m=remove;c=shards;a=1700} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.34 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #34 <#C9CDD6>por <#D89BFF>✦ 1700<#C9CDD6>."} @Self'
@@ -1631,9 +1631,9 @@ baul_comprar_34:
 baul_comprar_35:
   Conditions:
   - 'Permission{p=axvaults.vault.34} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1750} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1750} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1750} @Self'
+  - 'currency{m=remove;c=shards;a=1750} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.35 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #35 <#C9CDD6>por <#D89BFF>✦ 1750<#C9CDD6>."} @Self'
@@ -1642,9 +1642,9 @@ baul_comprar_35:
 baul_comprar_36:
   Conditions:
   - 'Permission{p=axvaults.vault.35} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1800} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1800} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1800} @Self'
+  - 'currency{m=remove;c=shards;a=1800} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.36 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #36 <#C9CDD6>por <#D89BFF>✦ 1800<#C9CDD6>."} @Self'
@@ -1653,9 +1653,9 @@ baul_comprar_36:
 baul_comprar_37:
   Conditions:
   - 'Permission{p=axvaults.vault.36} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1850} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1850} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1850} @Self'
+  - 'currency{m=remove;c=shards;a=1850} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.37 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #37 <#C9CDD6>por <#D89BFF>✦ 1850<#C9CDD6>."} @Self'
@@ -1664,9 +1664,9 @@ baul_comprar_37:
 baul_comprar_38:
   Conditions:
   - 'Permission{p=axvaults.vault.37} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1900} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1900} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1900} @Self'
+  - 'currency{m=remove;c=shards;a=1900} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.38 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #38 <#C9CDD6>por <#D89BFF>✦ 1900<#C9CDD6>."} @Self'
@@ -1675,9 +1675,9 @@ baul_comprar_38:
 baul_comprar_39:
   Conditions:
   - 'Permission{p=axvaults.vault.38} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=1950} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=1950} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1950} @Self'
+  - 'currency{m=remove;c=shards;a=1950} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.39 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #39 <#C9CDD6>por <#D89BFF>✦ 1950<#C9CDD6>."} @Self'
@@ -1686,9 +1686,9 @@ baul_comprar_39:
 baul_comprar_40:
   Conditions:
   - 'Permission{p=axvaults.vault.39} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=2000} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=2000} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2000} @Self'
+  - 'currency{m=remove;c=shards;a=2000} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.40 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #40 <#C9CDD6>por <#D89BFF>✦ 2000<#C9CDD6>."} @Self'
@@ -1697,9 +1697,9 @@ baul_comprar_40:
 baul_comprar_41:
   Conditions:
   - 'Permission{p=axvaults.vault.40} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=2050} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=2050} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2050} @Self'
+  - 'currency{m=remove;c=shards;a=2050} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.41 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #41 <#C9CDD6>por <#D89BFF>✦ 2050<#C9CDD6>."} @Self'
@@ -1708,9 +1708,9 @@ baul_comprar_41:
 baul_comprar_42:
   Conditions:
   - 'Permission{p=axvaults.vault.41} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=2100} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=2100} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2100} @Self'
+  - 'currency{m=remove;c=shards;a=2100} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.42 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #42 <#C9CDD6>por <#D89BFF>✦ 2100<#C9CDD6>."} @Self'
@@ -1719,9 +1719,9 @@ baul_comprar_42:
 baul_comprar_43:
   Conditions:
   - 'Permission{p=axvaults.vault.42} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=2150} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=2150} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2150} @Self'
+  - 'currency{m=remove;c=shards;a=2150} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.43 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #43 <#C9CDD6>por <#D89BFF>✦ 2150<#C9CDD6>."} @Self'
@@ -1730,9 +1730,9 @@ baul_comprar_43:
 baul_comprar_44:
   Conditions:
   - 'Permission{p=axvaults.vault.43} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=2200} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=2200} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2200} @Self'
+  - 'currency{m=remove;c=shards;a=2200} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.44 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #44 <#C9CDD6>por <#D89BFF>✦ 2200<#C9CDD6>."} @Self'
@@ -1741,9 +1741,9 @@ baul_comprar_44:
 baul_comprar_45:
   Conditions:
   - 'Permission{p=axvaults.vault.44} trueElse baul_orden'
-  - 'currency{m=check;c=coinsengine-shards;a=2250} falseElse baul_sin_shards'
+  - 'currency{m=check;c=shards;a=2250} falseElse baul_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2250} @Self'
+  - 'currency{m=remove;c=shards;a=2250} @Self'
   - 'command{c="lp user {caster_name} permission set axvaults.vault.45 true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Bóvedas</bold> <dark_gray>» <#C9CDD6>Has desbloqueado la <#55FF00>Bóveda #45 <#C9CDD6>por <#D89BFF>✦ 2250<#C9CDD6>."} @Self'

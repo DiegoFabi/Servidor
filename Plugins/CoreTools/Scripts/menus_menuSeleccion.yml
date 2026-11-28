@@ -73,9 +73,9 @@ cosm_alma_click:
   - 'command{c="particula usar alma";runas=player} @Self'
 cosm_alma_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=1500} falseElse cosm_sin_shards'
+  - 'currency{m=check;c=shards;a=1500} falseElse cosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1500} @Self'
+  - 'currency{m=remove;c=shards;a=1500} @Self'
   - 'command{c="lp user {caster_name} permission set cosmetico.particula.alma true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <light_purple><bold>Partículas</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#9FE8FF:#4FB3D9>Aura de Almas</gradient> <#C9CDD6>por <#D89BFF>✦ 1500"} @Self'
@@ -89,9 +89,9 @@ cosm_cerezo_click:
   - 'command{c="particula usar cerezo";runas=player} @Self'
 cosm_cerezo_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=1800} falseElse cosm_sin_shards'
+  - 'currency{m=check;c=shards;a=1800} falseElse cosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=1800} @Self'
+  - 'currency{m=remove;c=shards;a=1800} @Self'
   - 'command{c="lp user {caster_name} permission set cosmetico.particula.cerezo true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <light_purple><bold>Partículas</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFD1E6:#FF8FB8>Pétalos de Cerezo</gradient> <#C9CDD6>por <#D89BFF>✦ 1800"} @Self'
@@ -105,9 +105,9 @@ cosm_chispas_click:
   - 'command{c="particula usar chispas";runas=player} @Self'
 cosm_chispas_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2000} falseElse cosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2000} falseElse cosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2000} @Self'
+  - 'currency{m=remove;c=shards;a=2000} @Self'
   - 'command{c="lp user {caster_name} permission set cosmetico.particula.chispas true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <light_purple><bold>Partículas</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFF3A6:#FFC83D>Halo Eléctrico</gradient> <#C9CDD6>por <#D89BFF>✦ 2000"} @Self'
@@ -121,9 +121,9 @@ cosm_brasas_click:
   - 'command{c="particula usar brasas";runas=player} @Self'
 cosm_brasas_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2200} falseElse cosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2200} falseElse cosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2200} @Self'
+  - 'currency{m=remove;c=shards;a=2200} @Self'
   - 'command{c="lp user {caster_name} permission set cosmetico.particula.brasas true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <light_purple><bold>Partículas</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFC2A6:#FF6F45>Estela de Brasas</gradient> <#C9CDD6>por <#D89BFF>✦ 2200"} @Self'
@@ -137,9 +137,9 @@ cosm_melodia_click:
   - 'command{c="particula usar melodia";runas=player} @Self'
 cosm_melodia_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse cosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse cosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set cosmetico.particula.melodia true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <light_purple><bold>Partículas</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#C6FFD6:#4FD99A>Melodía</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -153,9 +153,9 @@ cosm_corazones_click:
   - 'command{c="particula usar corazones";runas=player} @Self'
 cosm_corazones_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse cosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse cosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set cosmetico.particula.corazones true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <light_purple><bold>Partículas</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFC2D1:#F0607C>Corona de Corazones</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -169,9 +169,9 @@ cosm_escarcha_click:
   - 'command{c="particula usar escarcha";runas=player} @Self'
 cosm_escarcha_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse cosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse cosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set cosmetico.particula.escarcha true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <light_purple><bold>Partículas</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#E6F7FF:#7FC8FF>Espiral de Escarcha</gradient> <#C9CDD6>por <#D89BFF>✦ 3500"} @Self'

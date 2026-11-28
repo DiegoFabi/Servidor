@@ -9,9 +9,9 @@ hcosm_cemetery_witch_hat_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_cemetery_witch_hat_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.cemetery_witch_hat true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#B57BFF:#6B2FB3>Sombrero de la Bruja del Cementerio</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -26,9 +26,9 @@ hcosm_chained_monstruosity_collar_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_chained_monstruosity_collar_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.chained_monstruosity_collar true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#C9CDD6:#6E7380>Collar de la Monstruosidad Encadenada</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -43,9 +43,9 @@ hcosm_crow_lord_hat_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_crow_lord_hat_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.crow_lord_hat true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#8FA3C7:#2E3A55>Sombrero del Señor de los Cuervos</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -60,9 +60,9 @@ hcosm_noir_elegance_tophat_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_noir_elegance_tophat_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.noir_elegance_tophat true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FF8A8A:#7A1F2B>Chistera de la Elegancia Noir</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -77,9 +77,9 @@ hcosm_archmage_hat_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_archmage_hat_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.archmage_hat true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#7FD8FF:#2F6FB3>Sombrero del Archimago</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -94,9 +94,9 @@ hcosm_ritualistic_hoodie_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_ritualistic_hoodie_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.ritualistic_hoodie true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FF7A45:#8B2500>Capucha Ritual</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -111,9 +111,9 @@ hcosm_skeleton_control_hat_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_skeleton_control_hat_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.skeleton_control_hat true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#E6E8EE:#8A8F99>Sombrero del Amo de los Esqueletos</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -128,9 +128,9 @@ hcosm_spike_lord_helmet_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_spike_lord_helmet_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.spike_lord_helmet true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFB347:#8B4A00>Yelmo del Señor de las Púas</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -145,9 +145,9 @@ hcosm_witch_hat_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_witch_hat_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.witch_hat true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#C38BFF:#5B2A86>Sombrero de Bruja</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -162,9 +162,9 @@ hcosm_sun_wizard_hat_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_sun_wizard_hat_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.sun_wizard_hat true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFE45C:#FF8A00>Sombrero del Mago Solar</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -179,9 +179,9 @@ hcosm_moon_wizard_hat_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_moon_wizard_hat_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=2500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=2500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=2500} @Self'
+  - 'currency{m=remove;c=shards;a=2500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.moon_wizard_hat true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#B8C6FF:#4A5BB3>Sombrero del Mago Lunar</gradient> <#C9CDD6>por <#D89BFF>✦ 2500"} @Self'
@@ -196,9 +196,9 @@ hcosm_cemetery_witch_cloak_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_cemetery_witch_cloak_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.cemetery_witch_cloak true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#B57BFF:#6B2FB3>Capa de la Bruja del Cementerio</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -213,9 +213,9 @@ hcosm_chained_monstruosity_back_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_chained_monstruosity_back_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.chained_monstruosity_back true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#C9CDD6:#6E7380>Cadenas de la Monstruosidad Encadenada</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -230,9 +230,9 @@ hcosm_crow_lord_wings_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_crow_lord_wings_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.crow_lord_wings true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#8FA3C7:#2E3A55>Alas del Señor de los Cuervos</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -247,9 +247,9 @@ hcosm_noir_elegance_shoulderpads_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_noir_elegance_shoulderpads_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.noir_elegance_shoulderpads true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FF8A8A:#7A1F2B>Hombreras de la Elegancia Noir</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -264,9 +264,9 @@ hcosm_archmage_shoulderpads_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_archmage_shoulderpads_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.archmage_shoulderpads true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#7FD8FF:#2F6FB3>Hombreras del Archimago</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -281,9 +281,9 @@ hcosm_ritualistic_back_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_ritualistic_back_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.ritualistic_back true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FF7A45:#8B2500>Ornamento Ritual</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -298,9 +298,9 @@ hcosm_skeleton_control_wings_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_skeleton_control_wings_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.skeleton_control_wings true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#E6E8EE:#8A8F99>Alas del Amo de los Esqueletos</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -315,9 +315,9 @@ hcosm_spike_lord_wings_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_spike_lord_wings_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.spike_lord_wings true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFB347:#8B4A00>Alas del Señor de las Púas</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -332,9 +332,9 @@ hcosm_witch_robe_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_witch_robe_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.witch_robe true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#C38BFF:#5B2A86>Túnica de Bruja</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -349,9 +349,9 @@ hcosm_sun_wizard_cloak_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_sun_wizard_cloak_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.sun_wizard_cloak true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFE45C:#FF8A00>Capa del Mago Solar</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -366,9 +366,9 @@ hcosm_moon_wizard_cloak_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_moon_wizard_cloak_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=4000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=4000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=4000} @Self'
+  - 'currency{m=remove;c=shards;a=4000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.moon_wizard_cloak true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#B8C6FF:#4A5BB3>Capa del Mago Lunar</gradient> <#C9CDD6>por <#D89BFF>✦ 4000"} @Self'
@@ -383,9 +383,9 @@ hcosm_cemetery_witch_broom_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_cemetery_witch_broom_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.cemetery_witch_broom true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#B57BFF:#6B2FB3>Escoba de la Bruja del Cementerio</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -400,9 +400,9 @@ hcosm_chained_monstruosity_sword_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_chained_monstruosity_sword_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.chained_monstruosity_sword true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#C9CDD6:#6E7380>Espada de la Monstruosidad Encadenada</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -417,9 +417,9 @@ hcosm_crow_lord_staff_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_crow_lord_staff_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.crow_lord_staff true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#8FA3C7:#2E3A55>Bastón del Señor de los Cuervos</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -434,9 +434,9 @@ hcosm_noir_elegance_staff_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_noir_elegance_staff_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.noir_elegance_staff true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FF8A8A:#7A1F2B>Bastón de la Elegancia Noir</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -451,9 +451,9 @@ hcosm_archmage_staff_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_archmage_staff_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.archmage_staff true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#7FD8FF:#2F6FB3>Bastón del Archimago</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -468,9 +468,9 @@ hcosm_ritualistic_staff_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_ritualistic_staff_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.ritualistic_staff true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FF7A45:#8B2500>Bastón Ritual</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -485,9 +485,9 @@ hcosm_skeleton_control_mace_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_skeleton_control_mace_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.skeleton_control_mace true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#E6E8EE:#8A8F99>Maza del Amo de los Esqueletos</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -502,9 +502,9 @@ hcosm_spike_lord_sword_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_spike_lord_sword_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.spike_lord_sword true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFB347:#8B4A00>Espada del Señor de las Púas</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -519,9 +519,9 @@ hcosm_witch_broom_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_witch_broom_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.witch_broom true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#C38BFF:#5B2A86>Escoba de Bruja</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -536,9 +536,9 @@ hcosm_sun_wizard_staff_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_sun_wizard_staff_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.sun_wizard_staff true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#FFE45C:#FF8A00>Bastón del Mago Solar</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -553,9 +553,9 @@ hcosm_moon_wizard_staff_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_moon_wizard_staff_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3000} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3000} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3000} @Self'
+  - 'currency{m=remove;c=shards;a=3000} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.moon_wizard_staff true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#B8C6FF:#4A5BB3>Bastón del Mago Lunar</gradient> <#C9CDD6>por <#D89BFF>✦ 3000"} @Self'
@@ -570,9 +570,9 @@ hcosm_bat_balloon_click:
   - 'playsound{sound="minecraft:item.armor.equip_leather";volume=1;pitch=1.2} @Self'
 hcosm_bat_balloon_comprar:
   Conditions:
-  - 'currency{m=check;c=coinsengine-shards;a=3500} falseElse hcosm_sin_shards'
+  - 'currency{m=check;c=shards;a=3500} falseElse hcosm_sin_shards'
   Mechanics:
-  - 'currency{m=remove;c=coinsengine-shards;a=3500} @Self'
+  - 'currency{m=remove;c=shards;a=3500} @Self'
   - 'command{c="lp user {caster_name} permission set hmccosmetics.bat_balloon true";runas=console} @Self'
   - 'playsound{sound="minecraft:entity.player.levelup";volume=1;pitch=1.2} @Self'
   - 'message{m="<dark_gray>┃ <gold><bold>Cosméticos</bold> <dark_gray>» <#C9CDD6>Has comprado <gradient:#C38BFF:#5B2A86>Globo de Murciélago</gradient> <#C9CDD6>por <#D89BFF>✦ 3500"} @Self'

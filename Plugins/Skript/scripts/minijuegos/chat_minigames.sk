@@ -2,9 +2,9 @@
 #  chat_minigames.sk - Minijuegos de chat con recompensa
 #  Requiere: Skript 2.10+ (tags MiniMessage) y Vault
 #
-#  Economia: ExcellentEconomy expone la moneda "money" como
+#  Economia: CoreTools expone la moneda "money" como
 #  economia de Vault (config.yml -> Integration.Vault.EconomyCurrency: money),
-#  por eso "player's balance" opera directamente sobre ExcellentEconomy money
+#  por eso "player's balance" opera directamente sobre money de CoreTools
 #  en memoria, sin ejecutar comandos ni leer archivos.
 #
 #  Rendimiento:
@@ -18,7 +18,7 @@
 # ============================================================
 
 options:
-    # Recompensa aleatoria (money de ExcellentEconomy)
+    # Recompensa aleatoria (money de CoreTools)
     min-premio: 500
     max-premio: 1000
     # Recompensa del traductor (inglés -> español)

@@ -38,10 +38,10 @@ Boards:
     - ' <glyph:star> <green>%player_name%'
     - ' <glyph:crown> <white>Rango: <white>%luckperms_prefix%</white>'
     - <gray>
-    - '  <glyph:gold_coin> <white>Billetera: <gold>%excellenteconomy_balance_short_legacy_money%'
+    - '  <glyph:gold_coin> <white>Billetera: <gold>%coretools_eco_money%'
     - '  <glyph:castle_entrance> <white>Clan: <white>%justteams_name%'
     - '  <glyph:trophy> <white>Nivel: <green>%player_level%'
     - <gray>
     - ' <glyph:checkmark> <white>Conectados: <aqua>%server_online%'
-    - ' <glyph:diamond> <white>Shards:<light_purple> %excellenteconomy_balance_short_legacy_shards%'
+    - ' <glyph:diamond> <white>Shards:<light_purple> %coretools_eco_shards%'
     - ' '

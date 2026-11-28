@@ -3,7 +3,7 @@
 #  Requiere: Skript 2.10+ (tags MiniMessage), Vault, SkBee y
 #  utils/items.sk (itemDar / buzón global)
 #
-#  Economía: ExcellentEconomy "money" (moneda de Vault), por eso
+#  Economía: CoreTools "money" (moneda de Vault), por eso
 #  "player's balance" lee y modifica money directamente.
 #
 #  Comandos:

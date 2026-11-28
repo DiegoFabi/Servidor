@@ -208,7 +208,7 @@ function jefe1Victoria(p: player):
     j1Particula({_p}, location of {_p} ~ vector(0, 1, 0), "minecraft:totem_of_undying", 150, 1.2)
     if {jefe1::vencido::%{_u}%} is not set:
         set {jefe1::vencido::%{_u}%} to true
-        execute console command "eco give %{_p}% {@recompensa} -sf"
+        execute console command "core-economy give money {@recompensa} %{_p}%"
         execute console command "itemjoin get jefe1_baraja %{_p}%"
         execute console command "itemjoin get jefe1_chistera %{_p}%"
         execute console command "tw facts set JqkG7oaDsX82Ler 1 %{_p}%"

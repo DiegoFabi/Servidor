@@ -12,7 +12,7 @@ panelrewards_b1_click:
   Conditions:
   - 'comparator{v1="%coretools_var_player_last_reward_claimed%";v2="%localtime_time_dd/MM/yyyy%"} trueElse panelrewards_b1_blocked'
   Mechanics:
-  - 'command{c="eco give {caster_name} 500 -sf";runas=op} @Self'
+  - 'command{c="core-economy give money 500 {caster_name}";runas=op} @Self'
   - 'command{c="xp add 100 points {caster_name} -s";runas=op} @Self'
   - 'command{c="xp add 100 points {caster_name} -s";runas=op} @Self'
   - 'message{m="&dRecompensas &7» &aHas obtenido 100 Monedas y 100 Puntos de Experiencia."} @Self'

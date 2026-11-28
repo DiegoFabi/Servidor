@@ -1,6 +1,6 @@
 # ============================================================
 #  tres_en_raya.sk - Minijuego "Tres en Raya" (Tic Tac Toe) 1v1
-#  Requiere: Skript 2.10+ y Vault (money de ExcellentEconomy)
+#  Requiere: Skript 2.10+ y Vault (money de CoreTools)
 #
 #  - Cada 55 minutos se anuncia en el chat (formato de eventos) con una
 #    apuesta aleatoria y un botón para unirse (60 s, 2 jugadores).
