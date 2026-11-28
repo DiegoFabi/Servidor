@@ -122,7 +122,7 @@ command /tutorial <text> <offline player> [<integer>]:
             set {_p} to "%arg-2%" parsed as player
             tutBarra({_p})
         else if arg-1 is "espera":
-            # 1 = pantalla "Presiona (F)": F libre para Typewriter y sin /saltar
+            # 1 = pantalla "Presiona (Shift)": sin /saltar
             if arg-3 is 1:
                 set {-tut::espera::%{_u}%} to true
             else:
@@ -157,7 +157,7 @@ command /tutorial <text> <offline player> [<integer>]:
 on command:
     {tutorial::%uuid of player%} is set
     set {_c} to lowercase command
-    # En la pantalla "Presiona (F)" no se puede saltar el tutorial
+    # En la pantalla "Presiona (Shift)" no se puede saltar el tutorial
     if {-tut::espera::%uuid of player%} is set:
         if {_c} is "saltar" or "skip":
             cancel event
@@ -195,8 +195,6 @@ on pick up:
 
 on swap hand items:
     {tutorial::%uuid of player%} < 3
-    # La F de "Presiona (F)" la recoge Typewriter (ignora eventos ya cancelados)
-    {-tut::espera::%uuid of player%} is not set
     cancel event
 
 on inventory click:
