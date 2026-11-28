@@ -85,6 +85,9 @@ function tutBarra(p: player):
     delete {-tut::barra::%{_u}%}
 
 on join:
+    # Por si se cayó el servidor en plena narración
+    if type of helmet of player is paper:
+        set helmet of player to air
     {tutorial::%uuid of player%} is set
     # Versión anterior guardaba una fecha: se pasa al paso 1
     if {tutorial::%uuid of player%} is not a number:
@@ -96,7 +99,14 @@ on join:
     player is online
     tutBarra(player)
 
+# Quita el casco de las barras de cine y devuelve el que tenía
+function tutCineQuitar(p: player):
+    type of helmet of {_p} is paper
+    set helmet of {_p} to {-tut::casco::%uuid of {_p}%} ? air
+    delete {-tut::casco::%uuid of {_p}%}
+
 on quit:
+    tutCineQuitar(player)
     delete {-tut::barra::%uuid of player%}
     delete {-tut::espera::%uuid of player%}
 
@@ -127,6 +137,18 @@ command /tutorial <text> <offline player> [<integer>]:
                 set {-tut::espera::%{_u}%} to true
             else:
                 delete {-tut::espera::%{_u}%}
+        else if arg-1 is "cine":
+            # Barras de cine de la narración: el objeto va en el casco real mientras dura
+            # (la cámara de Typewriter rehace el inventario falso y, al devolver el casco,
+            # tiene que devolver también las barras para que no parpadeen)
+            arg-2 is online
+            set {_p} to "%arg-2%" parsed as player
+            if arg-3 is 1:
+                tutCineQuitar({_p})
+                set {-tut::casco::%{_u}%} to helmet of {_p}
+                execute console command "item replace entity %{_p}% armor.head with minecraft:paper[equippable={slot:'head',camera_overlay:'minecraft:interfaz/cine_barras',swappable:0b},item_model='minecraft:air']"
+            else:
+                tutCineQuitar({_p})
         else if arg-1 is "paso":
             arg-3 is set
             {tutorial::%{_u}%} is set
