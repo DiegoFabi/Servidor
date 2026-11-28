@@ -18,7 +18,7 @@ road_network:
   distance:
     # Distancia máxima entre dos nodos.
     # También es el radio máximo al que puede estar el jugador de un nodo para usar la red
-    max: 100.0
+    max: 330.0
   path_stream:
     # Tiempo en milisegundos tras el cual se cancela un rastro de partículas
     timeout: 15000
