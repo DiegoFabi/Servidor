@@ -21,8 +21,8 @@ self-host-ip: '*'
 self-host-port: 8163
 merge-other-folders: []
 loading-head: random
-default-hud:
-- test_hud
+# Sin HUD por defecto: BetterHud solo se usa para el modo cine (popup modo_cine)
+default-hud: []
 default-popup: []
 default-compass: []
 load-minecraft-default-textures: false

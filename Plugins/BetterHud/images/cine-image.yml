@@ -1,4 +1,5 @@
-# Modo cine: barra negra (1024 x 40 px) para arriba y abajo de la pantalla.
+# Modo cine: tramo de barra negra de 256 x 40 px (los glifos de fuente no pueden
+# superar los 256 px del atlas de Minecraft), se repite 4 veces por barra.
 cine_barra:
   type: single
   file: cine_barra.png

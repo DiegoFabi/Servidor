@@ -1,13 +1,37 @@
-# Modo cine: dos barras negras, una pegada arriba y otra abajo.
+# Modo cine: dos barras negras (4 tramos de 256 px cada una), arriba y abajo.
 cine_arriba:
   images:
     1:
       name: cine_barra
       x: -512
       y: 0
+    2:
+      name: cine_barra
+      x: -256
+      y: 0
+    3:
+      name: cine_barra
+      x: 0
+      y: 0
+    4:
+      name: cine_barra
+      x: 256
+      y: 0
 cine_abajo:
   images:
     1:
       name: cine_barra
       x: -512
+      y: -40
+    2:
+      name: cine_barra
+      x: -256
+      y: -40
+    3:
+      name: cine_barra
+      x: 0
+      y: -40
+    4:
+      name: cine_barra
+      x: 256
       y: -40
