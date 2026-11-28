@@ -1,8 +1,9 @@
 # Etiquetas de rango (TAG)
 # Texturas: pack/assets/minecraft/textures/default/tags/
 # Uso en TAB/chat: <glyph:owner_tag>
-# placeholders: símbolo único (①-⑫) que Nexo reemplaza por el glyph en chat
-# y textos de otros plugins (p. ej. como prefijo en LuckPerms). Ni los
+# Prefijo en LuckPerms: el char con su fuente, p. ej. <font:nexo:default>ꒇ</font>
+# (se ve en chat, scoreboard y tab sin que Nexo procese el chat).
+# placeholders (①-⑫): solo para textos que Nexo sí procesa. Ni los
 # placeholders ni los char se repiten con ningún otro glyph.
 baron_tag:
   texture: default/tags/baron_tag

@@ -102,9 +102,10 @@ Plugin:
     villagers: true
     anvil: true
     signs: true
-    # chat: true es necesario: los prefijos de rango (①-⑫ en LuckPerms) se convierten
-    # en los tags de glyphs/tags.yml solo si Nexo procesa el chat.
-    chat: true
+    # chat: false. Si Nexo procesa el chat, TypeWriter guarda cada mensaje dos veces
+    # y los repite al cerrar un diálogo. Los rangos de LuckPerms van ya como carácter
+    # del glyph con su fuente (<font:nexo:default>ꒇ</font>), así se ven sin Nexo.
+    chat: false
     chat_standard_tags: true
     translatable: true
     books: true
