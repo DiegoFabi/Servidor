@@ -2,6 +2,3 @@ respaldos/
 # ModelEngine genera esta carpeta solo al arrancar o con /meg reload
 Plugins/ModelEngine/resource pack/
 
-# BetterHud genera su pack al arrancar
-Plugins/BetterHud/build/
-Plugins/BetterHud/build.zip

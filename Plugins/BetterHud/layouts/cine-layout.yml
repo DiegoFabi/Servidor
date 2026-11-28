@@ -1,37 +1,15 @@
-# Modo cine: dos barras negras (4 tramos de 256 px cada una), arriba y abajo.
+# Modo cine: la barra de 32 x 1 px estirada x40 = 1280 x 40 px de GUI, centrada.
 cine_arriba:
   images:
     1:
       name: cine_barra
-      x: -512
+      x: -640
       y: 0
-    2:
-      name: cine_barra
-      x: -256
-      y: 0
-    3:
-      name: cine_barra
-      x: 0
-      y: 0
-    4:
-      name: cine_barra
-      x: 256
-      y: 0
+      scale: 40
 cine_abajo:
   images:
     1:
       name: cine_barra
-      x: -512
+      x: -640
       y: -40
-    2:
-      name: cine_barra
-      x: -256
-      y: -40
-    3:
-      name: cine_barra
-      x: 0
-      y: -40
-    4:
-      name: cine_barra
-      x: 256
-      y: -40
+      scale: 40

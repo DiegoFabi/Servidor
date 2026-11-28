@@ -21,8 +21,8 @@ self-host-ip: '*'
 self-host-port: 8163
 merge-other-folders: []
 loading-head: random
-# Sin HUD por defecto: BetterHud solo se usa para el modo cine (popup modo_cine)
-default-hud: []
+default-hud:
+- test_hud
 default-popup: []
 default-compass: []
 load-minecraft-default-textures: false
@@ -36,5 +36,4 @@ legacy-serializer: ampersand
 minecraft-jar-version: bukkit
 remove-default-hotbar: false
 disable-legacy-offset: true
-# Prueba: BetterHud no se mezcla con el pack de Nexo (ver si el pack de Nexo vuelve a cargar)
-merge-with-external-resources: false
+merge-with-external-resources: true
