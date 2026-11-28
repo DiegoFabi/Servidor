@@ -21,8 +21,8 @@ self-host-ip: '*'
 self-host-port: 8163
 merge-other-folders: []
 loading-head: random
-default-hud:
-- test_hud
+# Sin HUD por defecto: solo se usa el modo cine (huds/cine-hud.yml), que activa Typewriter
+default-hud: []
 default-popup: []
 default-compass: []
 load-minecraft-default-textures: false
