@@ -1,0 +1,4 @@
+# Modo cine: barra negra (1024 x 40 px) para arriba y abajo de la pantalla.
+cine_barra:
+  type: single
+  file: cine_barra.png

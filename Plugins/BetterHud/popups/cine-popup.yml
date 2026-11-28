@@ -1,0 +1,23 @@
+# Modo cine (narración del tutorial). Typewriter lo muestra al empezar la
+# narración y lo quita al terminar:
+#   betterhud popup show <jugador> modo_cine   /   betterhud popup hide <jugador> modo_cine
+# Dura como máximo 90 s por si el jugador sale a mitad.
+modo_cine:
+  layouts:
+    1:
+      name: cine_arriba
+      gui:
+        x: 50
+        y: 0
+      pixel:
+        x: 0
+        y: 0
+    2:
+      name: cine_abajo
+      gui:
+        x: 50
+        y: 100
+      pixel:
+        x: 0
+        y: 0
+  duration: 1800

@@ -1,0 +1,13 @@
+# Modo cine: dos barras negras, una pegada arriba y otra abajo.
+cine_arriba:
+  images:
+    1:
+      name: cine_barra
+      x: -512
+      y: 0
+cine_abajo:
+  images:
+    1:
+      name: cine_barra
+      x: -512
+      y: -40
