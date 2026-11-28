@@ -21,7 +21,7 @@
 # ============================================================
 
 options:
-    prefijo: <gradient:#C38BFF:#7A5CFF><bold>Jefe</bold></gradient> <dark_gray>»<reset>
+    prefijo: <gradient:##C38BFF:##7A5CFF><bold>Jefe</bold></gradient> <dark_gray>»<reset>
     mundo: Utils
     # Centro aproximado de la región boss_1 (x 262-396, z 190-405)
     jugador-x: 329.5

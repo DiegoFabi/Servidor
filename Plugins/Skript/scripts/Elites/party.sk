@@ -16,7 +16,7 @@
 options:
     max: 6
     rango: 64
-    p: <#7FD8FF>Party <dark_gray>» <#C9CDD6>
+    p: <##7FD8FF>Party <dark_gray>» <##C9CDD6>
     t_menu: Party
     t_invitar: Party · Invitar
 
@@ -216,23 +216,37 @@ on damage of player:
     {_a} is partyLider(victim)
     cancel event
 
-on death:
+# La experiencia de una muerte solo se puede leer en "on experience spawn":
+# la muerte apunta quién la mató y el reparto se hace ahí.
+on death with priority lowest:
     victim is not a player
     attacker is a player
-    set {_l} to partyLider(attacker)
+    partyLider(attacker) is set
+    set {-party::muerte::loc} to location of victim
+    set {-party::muerte::quien} to attacker
+
+on experience spawn:
+    {-party::muerte::loc} is set
+    set {_loc} to {-party::muerte::loc}
+    set {_a} to {-party::muerte::quien}
+    delete {-party::muerte::*}
+    world of event-location is world of {_loc}
+    distance between event-location and {_loc} < 3
+    {_a} is online
+    set {_l} to partyLider({_a})
     {_l} is set
     set {_xp} to dropped experience
     {_xp} > 0
     loop {-party::miembros::%uuid of {_l}%::*}:
-        if world of loop-value is world of victim:
-            if distance between loop-value and victim <= {@rango}:
+        if world of loop-value is world of {_loc}:
+            if distance between loop-value and {_loc} <= {@rango}:
                 add loop-value to {_cerca::*}
     size of {_cerca::*} > 1
     set {_parte} to ceil({_xp} / size of {_cerca::*})
     set dropped experience to {_parte}
     loop {_cerca::*}:
-        loop-value is not attacker
-        give {_parte} xp to loop-value
+        loop-value is not {_a}
+        execute console command "xp add %loop-value% %{_parte}% points"
 
 on quit:
     partyLider(player) is set

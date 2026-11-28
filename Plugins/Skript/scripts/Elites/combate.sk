@@ -8,7 +8,7 @@
 # ============================================================
 options:
     segundos: 15
-    prefijo: <#FF6B6B>⚔ <#C9CDD6>
+    prefijo: <##FF6B6B>⚔ <##C9CDD6>
 
 function combateMarcar(p: player):
     set {_id} to uuid of {_p}

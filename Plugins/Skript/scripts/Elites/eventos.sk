@@ -19,7 +19,7 @@ options:
     huida: 10
     dist_min: 30
     dist_max: 110
-    p: <gradient:#FF5C5C:#FFB347>☠ Evento</gradient> <dark_gray>»<reset>
+    p: <gradient:##FF5C5C:##FFB347>☠ Evento</gradient> <dark_gray>»<reset>
 
 # ---------- Registro de eventos (generado desde EliteMobs) ----------
 # Por tiempo: "id|condición|nombre|jefes"   condición: normal, noche, nether, end, oceano, bioma:a,b
@@ -114,8 +114,9 @@ function evCondOk(p: player, c: text) :: boolean:
     if {_c} starts with "bioma:":
         replace all "bioma:" in {_c} with ""
         loop split {_c} at ",":
-            replace all "_" in loop-value with " "
-            if {_b} is loop-value:
+            set {_v} to loop-value
+            replace all "_" in {_v} with " "
+            if {_b} is {_v}:
                 return true
     return false
 
@@ -317,7 +318,8 @@ on break:
             evIniciar(loop-value, location of event-block)
             stop
 
-on fishing state of caught fish:
+on fishing:
+    fishing state is caught fish
     {-ev::activo} is not set
     evMundo(world of player) is not "ninguno"
     loop {-ev::accion::*}:
@@ -353,12 +355,22 @@ on death:
     victim has scoreboard tag "elite_evento"
     if {-ev::huyendo} is true:
         clear drops
-        set dropped experience to 0
+        # La experiencia se anula en "on experience spawn" (aquí no se puede tocar)
+        set {-ev::sinxp} to location of victim
         stop
     {-ev::activo} is set
     remove 1 from {-ev::vivos}
     {-ev::vivos} <= 0
     evVictoria()
+
+# El jefe que huye no suelta experiencia
+on experience spawn:
+    {-ev::sinxp} is set
+    set {_l} to {-ev::sinxp}
+    delete {-ev::sinxp}
+    world of event-location is world of {_l}
+    distance between event-location and {_l} < 3
+    cancel event
 
 # ---------- Rastreo (solo trabaja si alguien rastrea) ----------
 every 2 seconds:
