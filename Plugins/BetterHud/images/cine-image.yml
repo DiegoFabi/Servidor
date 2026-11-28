@@ -1,5 +1,0 @@
-# Modo cine: barra negra de 32 x 1 px. Es negro liso, así que se estira sin perder
-# calidad (scale en el layout) y la textura apenas pesa.
-cine_barra:
-  type: single
-  file: cine_barra.png
