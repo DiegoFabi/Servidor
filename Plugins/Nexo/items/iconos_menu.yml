@@ -6,3 +6,61 @@ icono_discord:
   Pack:
     texture: iconos/discord
     custom_model_data: 1184
+
+# Fila inferior del perfil (CoreTools panelProfile): casillas con el mismo estilo que la textura del menú
+icono_perfil_habilidades:
+  itemname: <white>Habilidades
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_habilidades
+    custom_model_data: 1185
+icono_perfil_estadisticas:
+  itemname: <white>Estadísticas
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_estadisticas
+    custom_model_data: 1186
+icono_perfil_ranking:
+  itemname: <white>Ranking
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_ranking
+    custom_model_data: 1187
+icono_perfil_mana:
+  itemname: <white>Maná
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_mana
+    custom_model_data: 1188
+icono_perfil_mensajes:
+  itemname: <white>Mensajes Privados
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_mensajes
+    custom_model_data: 1189
+icono_perfil_tp:
+  itemname: <white>Peticiones de TP
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_tp
+    custom_model_data: 1190
+icono_perfil_menciones:
+  itemname: <white>Menciones
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_menciones
+    custom_model_data: 1191
+icono_perfil_phantoms:
+  itemname: <white>Phantoms
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_phantoms
+    custom_model_data: 1192

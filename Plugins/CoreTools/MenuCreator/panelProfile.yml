@@ -271,7 +271,7 @@ panelProfile:
       slots:
       - 36
       source: nexo
-      id: skills_abilities_btn
+      id: icono_perfil_habilidades
       name: '<white><glyph:pack1_stats> <gradient:#FFE29A:#FFB347>Habilidades</gradient>'
       lore:
       - '<#C9CDD6>Tus 11 habilidades, sus niveles'
@@ -292,7 +292,7 @@ panelProfile:
       slots:
       - 37
       source: nexo
-      id: stats_animation
+      id: icono_perfil_estadisticas
       name: '<white><glyph:heart> <gradient:#FFE29A:#FFB347>Estadísticas</gradient>'
       lore:
       - '<#C9CDD6>Tu perfil de habilidades: vida, fuerza,'
@@ -313,7 +313,7 @@ panelProfile:
       slots:
       - 38
       source: nexo
-      id: skills_leaderboard_btn
+      id: icono_perfil_ranking
       name: '<white><glyph:trophy> <gradient:#FFE29A:#FFB347>Ranking</gradient>'
       lore:
       - '<#C9CDD6>Los mejores jugadores en'
@@ -334,7 +334,7 @@ panelProfile:
       slots:
       - 39
       source: nexo
-      id: icon_mana
+      id: icono_perfil_mana
       name: '<white><glyph:potion> <gradient:#FFE29A:#FFB347>Maná</gradient>'
       lore:
       - '<#C9CDD6>Tu maná actual y máximo para'
@@ -355,7 +355,7 @@ panelProfile:
       slots:
       - 40
       source: nexo
-      id: job_icon_enabled
+      id: icono_perfil_mensajes
       name: '<white><glyph:envelope> <gradient:#FFE29A:#FFB347>Mensajes Privados</gradient>'
       lore:
       - '<#C9CDD6>Activa o desactiva los'
@@ -376,7 +376,7 @@ panelProfile:
       slots:
       - 41
       source: nexo
-      id: job_icon_enabled
+      id: icono_perfil_tp
       name: '<white><glyph:castle_entrance> <gradient:#FFE29A:#FFB347>Peticiones de TP</gradient>'
       lore:
       - '<#C9CDD6>Activa o desactiva las'
@@ -397,7 +397,7 @@ panelProfile:
       slots:
       - 42
       source: nexo
-      id: job_icon_enabled
+      id: icono_perfil_menciones
       name: '<white><glyph:person> <gradient:#FFE29A:#FFB347>Menciones</gradient>'
       lore:
       - '<#C9CDD6>Activa o desactiva el aviso'
@@ -418,7 +418,7 @@ panelProfile:
       slots:
       - 43
       source: nexo
-      id: job_icon_enabled
+      id: icono_perfil_phantoms
       name: '<white><glyph:skull> <gradient:#FFE29A:#FFB347>Phantoms</gradient>'
       lore:
       - '<#C9CDD6>Activa o desactiva que te'
