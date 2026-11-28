@@ -10,7 +10,8 @@ namespace: betterhud
 default-font-name: font.ttf
 bossbar-line: 1
 bossbar-resource-pack-line: 0
-merge-boss-bar: true
+# false: BetterHud no se mete dentro de otras bossbars (la del HUD de Typewriter se rompía)
+merge-boss-bar: false
 disable-to-bedrock-player: true
 build-folder-location: BetterHud/build
 pack-type: zip

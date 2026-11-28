@@ -1,8 +1,7 @@
 # ============================================================
 #  rango_marcador.sk - Rango del jugador en el marcador (Typewriter)
 #  El símbolo del prefijo de LuckPerms (①-⑫) no se convierte en el
-#  marcador, así que aquí se mira el grupo por permiso (group.<rango>,
-#  que LuckPerms da a cada grupo y a los que lo heredan) y se guarda
+#  marcador, así que aquí se miran los grupos de LuckPerms (Vault) y se guarda
 #  como número en el fact "marcador_rango" de Typewriter. El marcador
 #  muestra la etiqueta (<glyph:..._tag>) de ese número.
 #  Rendimiento: se comprueba al entrar y cada 10 s, y solo se manda el
@@ -16,10 +15,15 @@ on load:
     # Del más alto al más bajo (mismo orden que el TAB de SunLight)
     set {-rango::orden::*} to "owner", "moderador", "ayudante", "adminbuilder", "builder", "streamer", "emperador", "obispo", "baron", "soldado", "campesino", "esclavo" and "mercader"
 
+# Grupos reales de LuckPerms (vía Vault). No se usan permisos: a un OP
+# Minecraft le da todos por defecto y siempre saldría "owner".
 function rangoNumero(p: player) :: number:
+    set {_g::*} to groups of {_p}
     loop {-rango::orden::*}:
-        if {_p} has permission "group.%loop-value%":
-            return loop-index parsed as number
+        set {_o} to loop-value
+        loop {_g::*}:
+            if "%loop-value-2%" is {_o}:
+                return loop-index-1 parsed as number
     return 0
 
 function rangoActualizar(p: player):
@@ -36,7 +40,7 @@ on join:
     delete {-rango::actual::%uuid of player%}
     rangoActualizar(player)
 
-every 10 seconds:
+every 5 seconds:
     loop all players:
         rangoActualizar(loop-player)
 
