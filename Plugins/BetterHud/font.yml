@@ -1,5 +1,5 @@
 scale: 16
 height: 8
 ascent: 7
-merge-default-bitmap: false
-use-unifont: false
+merge-default-bitmap: true
+use-unifont: true
