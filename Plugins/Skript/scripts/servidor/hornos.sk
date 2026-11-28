@@ -1,0 +1,45 @@
+# ============================================================
+#  hornos.sk - Hornos Rápidos por jugador
+#  El nivel (1-8) se compra en /hornos (menú de CoreTools, menuHornos) y
+#  se guarda como permiso hornorapido.N. Cuando alguien abre un horno,
+#  alto horno o ahumador, ese horno queda a su nombre con su nivel: lo
+#  que se ponga a cocinar va a la velocidad de ese jugador. Romper el
+#  horno no cambia nada (el nivel es del jugador, no del bloque).
+#  Rendimiento: solo eventos (abrir horno y empezar a cocinar).
+#    {-ff::nivel::<ubicación>} = nivel de quien abrió ese horno por última vez
+# ============================================================
+options:
+    # Fracción del tiempo de cocción por nivel (1 = normal)
+    factores: 1, 0.85, 0.7, 0.6, 0.5, 0.4, 0.3, 0.22, 0.15
+
+on load:
+    delete {-ff::factor::*}
+    set {-ff::factor::*} to {@factores}
+
+function hornoNivel(p: player) :: number:
+    loop 8 times:
+        set {_n} to 9 - loop-number
+        if {_p} has permission "hornorapido.%{_n}%":
+            return {_n}
+    return 0
+
+on right click on furnace or blast furnace or smoker:
+    set {-ff::nivel::%location of event-block%} to hornoNivel(player)
+
+on smelting start:
+    set {_n} to {-ff::nivel::%location of event-block%} ? 0
+    {_n} > 0
+    set {_f} to {-ff::factor::%{_n} + 1%}
+    # Horno normal 10 s; alto horno y ahumador 5 s
+    set {_base} to 200
+    if event-block is blast furnace or smoker:
+        set {_base} to 100
+    set total cook time of event-block to (rounded ({_base} * {_f})) ticks
+
+on break of furnace or blast furnace or smoker:
+    delete {-ff::nivel::%location of event-block%}
+
+command /hornos:
+    aliases: hornosrapidos, fastfurnace
+    trigger:
+        execute console command "core-menu menuHornos %player%"

@@ -162,27 +162,6 @@ panelProfile:
       flags:
       - HIDE_ATTRIBUTES
       - HIDE_ADDITIONAL_TOOLTIP
-    mensajes:
-      location: top
-      slots:
-      - 43
-      source: vanilla
-      material: writable_book
-      name: <white><glyph:envelope> <gradient:#FFE29A:#FFB347>Mensajes Privados</gradient>
-      lore:
-      - <#C9CDD6>Activa o desactiva los mensajes
-      - <#C9CDD6>privados de otros jugadores.
-      - ''
-      - <white><glyph:raton_izq> <#7FB2FF>Clic para alternar
-      flags:
-      - HIDE_ATTRIBUTES
-      - HIDE_ADDITIONAL_TOOLTIP
-      left_click:
-        Scripts:
-        - panelprofile_b2_click
-      right_click:
-        Scripts:
-        - panelprofile_b2_click
     eq_casco:
       location: top
       slots:
@@ -203,86 +182,6 @@ panelProfile:
       slots:
       - 44
       dynamic_button: pf_boton_botas
-    boveda:
-      location: top
-      slots:
-      - 39
-      source: vanilla
-      material: barrel
-      name: <white><glyph:shield> <gradient:#FFE29A:#FFB347>Bóvedas</gradient>
-      lore:
-      - <#C9CDD6>Tus cofres personales.
-      - ''
-      - <white><glyph:raton_izq> <#7FB2FF>Clic para abrir
-      flags:
-      - HIDE_ATTRIBUTES
-      - HIDE_ADDITIONAL_TOOLTIP
-      left_click:
-        Scripts:
-        - panelprofile_bovedas_click
-      right_click:
-        Scripts:
-        - panelprofile_bovedas_click
-    mascotas:
-      location: top
-      slots:
-      - 40
-      source: vanilla
-      material: bone
-      name: <white><glyph:heart> <gradient:#FFE29A:#FFB347>Mascotas</gradient>
-      lore:
-      - <#C9CDD6>Invoca a tus compañeros.
-      - ''
-      - <white><glyph:raton_izq> <#7FB2FF>Clic para abrir
-      flags:
-      - HIDE_ATTRIBUTES
-      - HIDE_ADDITIONAL_TOOLTIP
-      left_click:
-        Scripts:
-        - panelprofile_mascotas_click
-      right_click:
-        Scripts:
-        - panelprofile_mascotas_click
-    cosmeticos:
-      location: top
-      slots:
-      - 41
-      source: vanilla
-      material: leather_horse_armor
-      name: <white><glyph:star> <gradient:#FFE29A:#FFB347>Cosméticos</gradient>
-      lore:
-      - <#C9CDD6>Sombreros, mochilas y más.
-      - ''
-      - <white><glyph:raton_izq> <#7FB2FF>Clic para abrir
-      flags:
-      - HIDE_ATTRIBUTES
-      - HIDE_ADDITIONAL_TOOLTIP
-      left_click:
-        Scripts:
-        - panelprofile_cosmeticos_click
-      right_click:
-        Scripts:
-        - panelprofile_cosmeticos_click
-    historia:
-      location: top
-      slots:
-      - 42
-      source: vanilla
-      material: book
-      name: <white><glyph:envelope> <gradient:#FFE29A:#FFB347>Historia</gradient>
-      lore:
-      - <#C9CDD6>Tu progreso en la historia.
-      - ''
-      - <white><glyph:raton_izq> <#7FB2FF>Clic para abrir
-      flags:
-      - HIDE_ATTRIBUTES
-      - HIDE_ADDITIONAL_TOOLTIP
-      left_click:
-        Scripts:
-        - panelprofile_historia_click
-      right_click:
-        Scripts:
-        - panelprofile_historia_click
     nivel:
       location: top
       slots:
@@ -367,58 +266,171 @@ panelProfile:
       right_click:
         Scripts:
         - panelprofile_protecciones_click
-    homes:
+    aura_habilidades:
       location: top
       slots:
       - 36
-      source: vanilla
-      material: red_bed
-      name: <white><glyph:settings> <gradient:#FFE29A:#FFB347>Mis Homes</gradient>
+      source: nexo
+      id: skills_abilities_btn
+      name: '<white><glyph:pack1_stats> <gradient:#FFE29A:#FFB347>Habilidades</gradient>'
       lore:
-      - <#C9CDD6>Tus puntos de regreso.
+      - '<#C9CDD6>Tus 11 habilidades, sus niveles'
+      - '<#C9CDD6>y las recompensas de cada una.'
       - ''
-      - <white><glyph:raton_izq> <#7FB2FF>Clic para ver
-      flags: *id001
+      - '<white><glyph:raton_izq> <#7FB2FF>Clic para abrir'
+      flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
       left_click:
         Scripts:
-        - panelprofile_homes_click
+        - pf_aura_habilidades_click
       right_click:
         Scripts:
-        - panelprofile_homes_click
-    particulas:
+        - pf_aura_habilidades_click
+    aura_estadisticas:
       location: top
       slots:
       - 37
-      source: vanilla
-      material: blaze_powder
-      name: <white><glyph:star> <gradient:#FFE29A:#FFB347>Partículas</gradient>
+      source: nexo
+      id: stats_animation
+      name: '<white><glyph:heart> <gradient:#FFE29A:#FFB347>Estadísticas</gradient>'
       lore:
-      - <#C9CDD6>Efectos a tu alrededor.
+      - '<#C9CDD6>Tu perfil de habilidades: vida, fuerza,'
+      - '<#C9CDD6>maná, suerte y demás estadísticas.'
       - ''
-      - <white><glyph:raton_izq> <#7FB2FF>Clic para elegir
-      flags: *id001
+      - '<white><glyph:raton_izq> <#7FB2FF>Clic para abrir'
+      flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
       left_click:
         Scripts:
-        - panelprofile_particulas_click
+        - pf_aura_estadisticas_click
       right_click:
         Scripts:
-        - panelprofile_particulas_click
-    buzon:
+        - pf_aura_estadisticas_click
+    aura_ranking:
       location: top
       slots:
       - 38
-      source: vanilla
-      material: chest
-      name: <white><glyph:envelope> <gradient:#FFE29A:#FFB347>Buzón</gradient>
+      source: nexo
+      id: skills_leaderboard_btn
+      name: '<white><glyph:trophy> <gradient:#FFE29A:#FFB347>Ranking</gradient>'
       lore:
-      - <#C9CDD6>Objetos que te llegaron
-      - <#C9CDD6>con el inventario lleno.
+      - '<#C9CDD6>Los mejores jugadores en'
+      - '<#C9CDD6>cada habilidad del servidor.'
       - ''
-      - <white><glyph:raton_izq> <#7FB2FF>Clic para recoger
-      flags: *id001
+      - '<white><glyph:raton_izq> <#7FB2FF>Clic para abrir'
+      flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
       left_click:
         Scripts:
-        - panelprofile_buzon_click
+        - pf_aura_ranking_click
       right_click:
         Scripts:
-        - panelprofile_buzon_click
+        - pf_aura_ranking_click
+    aura_mana:
+      location: top
+      slots:
+      - 39
+      source: nexo
+      id: icon_mana
+      name: '<white><glyph:potion> <gradient:#FFE29A:#FFB347>Maná</gradient>'
+      lore:
+      - '<#C9CDD6>Tu maná actual y máximo para'
+      - '<#C9CDD6>las habilidades de maná.'
+      - ''
+      - '<white><glyph:raton_izq> <#7FB2FF>Clic para ver'
+      flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      left_click:
+        Scripts:
+        - pf_aura_mana_click
+      right_click:
+        Scripts:
+        - pf_aura_mana_click
+    toggle_mensajes:
+      location: top
+      slots:
+      - 40
+      source: nexo
+      id: job_icon_enabled
+      name: '<white><glyph:envelope> <gradient:#FFE29A:#FFB347>Mensajes Privados</gradient>'
+      lore:
+      - '<#C9CDD6>Activa o desactiva los'
+      - '<#C9CDD6>mensajes privados (/msg).'
+      - ''
+      - '<white><glyph:raton_izq> <#7FB2FF>Clic para alternar'
+      flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      left_click:
+        Scripts:
+        - pf_toggle_mensajes_click
+      right_click:
+        Scripts:
+        - pf_toggle_mensajes_click
+    toggle_tp:
+      location: top
+      slots:
+      - 41
+      source: nexo
+      id: job_icon_enabled
+      name: '<white><glyph:castle_entrance> <gradient:#FFE29A:#FFB347>Peticiones de TP</gradient>'
+      lore:
+      - '<#C9CDD6>Activa o desactiva las'
+      - '<#C9CDD6>peticiones de teletransporte.'
+      - ''
+      - '<white><glyph:raton_izq> <#7FB2FF>Clic para alternar'
+      flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      left_click:
+        Scripts:
+        - pf_toggle_tp_click
+      right_click:
+        Scripts:
+        - pf_toggle_tp_click
+    toggle_menciones:
+      location: top
+      slots:
+      - 42
+      source: nexo
+      id: job_icon_enabled
+      name: '<white><glyph:person> <gradient:#FFE29A:#FFB347>Menciones</gradient>'
+      lore:
+      - '<#C9CDD6>Activa o desactiva el aviso'
+      - '<#C9CDD6>cuando te mencionan en el chat.'
+      - ''
+      - '<white><glyph:raton_izq> <#7FB2FF>Clic para alternar'
+      flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      left_click:
+        Scripts:
+        - pf_toggle_menciones_click
+      right_click:
+        Scripts:
+        - pf_toggle_menciones_click
+    toggle_phantoms:
+      location: top
+      slots:
+      - 43
+      source: nexo
+      id: job_icon_enabled
+      name: '<white><glyph:skull> <gradient:#FFE29A:#FFB347>Phantoms</gradient>'
+      lore:
+      - '<#C9CDD6>Activa o desactiva que te'
+      - '<#C9CDD6>persigan los phantoms de noche.'
+      - ''
+      - '<white><glyph:raton_izq> <#7FB2FF>Clic para alternar'
+      flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      left_click:
+        Scripts:
+        - pf_toggle_phantoms_click
+      right_click:
+        Scripts:
+        - pf_toggle_phantoms_click

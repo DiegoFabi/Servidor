@@ -1,0 +1,175 @@
+# Scripts del menú Hornos Rápidos (MenuCreator/menuHornos.yml).
+horno_boton_1:
+  Conditions:
+  - 'Permission{p=hornorapido.1} trueElse horno_boton_1_bloqueado'
+  Mechanics:
+  - 'itemstack{source="vanilla";material=lime_stained_glass_pane;amount=1;name="<white><glyph:checkmark> <gradient:#7FFF9E:#22E36A>Horno Rápido I</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#7FFF9E>+18%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#7FFF9E>85%, , <#22E36A>✔ Desbloqueado";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_boton_1_bloqueado:
+  Mechanics:
+  - 'itemstack{source="vanilla";material=red_stained_glass_pane;amount=1;name="<white><glyph:warning> <gradient:#FF8A8A:#FF3B3B>Horno Rápido I</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#FFB300>+18%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#FFB300>85%, <white><glyph:gold_coin> <#E6E8EE>Precio: <#FFD36B>60.000 €, , <white><glyph:raton_izq> <#7FB2FF>Clic para desbloquear";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_comprar_1:
+  Conditions:
+  - 'Permission{p=hornorapido.1} falseElse horno_ya_tienes'
+  - 'currency{m=check;c=money;a=60000} falseElse horno_sin_dinero'
+  Mechanics:
+  - 'currency{m=remove;c=money;a=60000} @Self'
+  - 'command{c="lp user {caster_name} permission set hornorapido.1 true";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.blastfurnace.fire_crackle";volume=1;pitch=1} @Self'
+  - 'playsound{sound="minecraft:entity.player.levelup";volume=0.8;pitch=1.3} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#C9CDD6>Has desbloqueado <#22E36A>Horno Rápido I<#C9CDD6>: tus hornos cocinan un <#7FFF9E>18%<#C9CDD6> más rápido."} @Self'
+  - 'command{c="core-menu menuHornos {caster_name}";runas=console} @Self'
+horno_boton_2:
+  Conditions:
+  - 'Permission{p=hornorapido.2} trueElse horno_boton_2_bloqueado'
+  Mechanics:
+  - 'itemstack{source="vanilla";material=lime_stained_glass_pane;amount=2;name="<white><glyph:checkmark> <gradient:#7FFF9E:#22E36A>Horno Rápido II</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#7FFF9E>+43%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#7FFF9E>70%, , <#22E36A>✔ Desbloqueado";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_boton_2_bloqueado:
+  Mechanics:
+  - 'itemstack{source="vanilla";material=red_stained_glass_pane;amount=2;name="<white><glyph:warning> <gradient:#FF8A8A:#FF3B3B>Horno Rápido II</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#FFB300>+43%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#FFB300>70%, <white><glyph:gold_coin> <#E6E8EE>Precio: <#FFD36B>100.000 €, <#9EA3AE>Requiere el nivel I, , <white><glyph:raton_izq> <#7FB2FF>Clic para desbloquear";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_comprar_2:
+  Conditions:
+  - 'Permission{p=hornorapido.2} falseElse horno_ya_tienes'
+  - 'Permission{p=hornorapido.1} trueElse horno_orden'
+  - 'currency{m=check;c=money;a=100000} falseElse horno_sin_dinero'
+  Mechanics:
+  - 'currency{m=remove;c=money;a=100000} @Self'
+  - 'command{c="lp user {caster_name} permission set hornorapido.2 true";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.blastfurnace.fire_crackle";volume=1;pitch=1} @Self'
+  - 'playsound{sound="minecraft:entity.player.levelup";volume=0.8;pitch=1.3} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#C9CDD6>Has desbloqueado <#22E36A>Horno Rápido II<#C9CDD6>: tus hornos cocinan un <#7FFF9E>43%<#C9CDD6> más rápido."} @Self'
+  - 'command{c="core-menu menuHornos {caster_name}";runas=console} @Self'
+horno_boton_3:
+  Conditions:
+  - 'Permission{p=hornorapido.3} trueElse horno_boton_3_bloqueado'
+  Mechanics:
+  - 'itemstack{source="vanilla";material=lime_stained_glass_pane;amount=3;name="<white><glyph:checkmark> <gradient:#7FFF9E:#22E36A>Horno Rápido III</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#7FFF9E>+67%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#7FFF9E>60%, , <#22E36A>✔ Desbloqueado";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_boton_3_bloqueado:
+  Mechanics:
+  - 'itemstack{source="vanilla";material=red_stained_glass_pane;amount=3;name="<white><glyph:warning> <gradient:#FF8A8A:#FF3B3B>Horno Rápido III</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#FFB300>+67%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#FFB300>60%, <white><glyph:gold_coin> <#E6E8EE>Precio: <#FFD36B>160.000 €, <#9EA3AE>Requiere el nivel II, , <white><glyph:raton_izq> <#7FB2FF>Clic para desbloquear";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_comprar_3:
+  Conditions:
+  - 'Permission{p=hornorapido.3} falseElse horno_ya_tienes'
+  - 'Permission{p=hornorapido.2} trueElse horno_orden'
+  - 'currency{m=check;c=money;a=160000} falseElse horno_sin_dinero'
+  Mechanics:
+  - 'currency{m=remove;c=money;a=160000} @Self'
+  - 'command{c="lp user {caster_name} permission set hornorapido.3 true";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.blastfurnace.fire_crackle";volume=1;pitch=1} @Self'
+  - 'playsound{sound="minecraft:entity.player.levelup";volume=0.8;pitch=1.3} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#C9CDD6>Has desbloqueado <#22E36A>Horno Rápido III<#C9CDD6>: tus hornos cocinan un <#7FFF9E>67%<#C9CDD6> más rápido."} @Self'
+  - 'command{c="core-menu menuHornos {caster_name}";runas=console} @Self'
+horno_boton_4:
+  Conditions:
+  - 'Permission{p=hornorapido.4} trueElse horno_boton_4_bloqueado'
+  Mechanics:
+  - 'itemstack{source="vanilla";material=lime_stained_glass_pane;amount=4;name="<white><glyph:checkmark> <gradient:#7FFF9E:#22E36A>Horno Rápido IV</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#7FFF9E>+100%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#7FFF9E>50%, , <#22E36A>✔ Desbloqueado";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_boton_4_bloqueado:
+  Mechanics:
+  - 'itemstack{source="vanilla";material=red_stained_glass_pane;amount=4;name="<white><glyph:warning> <gradient:#FF8A8A:#FF3B3B>Horno Rápido IV</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#FFB300>+100%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#FFB300>50%, <white><glyph:gold_coin> <#E6E8EE>Precio: <#FFD36B>240.000 €, <#9EA3AE>Requiere el nivel III, , <white><glyph:raton_izq> <#7FB2FF>Clic para desbloquear";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_comprar_4:
+  Conditions:
+  - 'Permission{p=hornorapido.4} falseElse horno_ya_tienes'
+  - 'Permission{p=hornorapido.3} trueElse horno_orden'
+  - 'currency{m=check;c=money;a=240000} falseElse horno_sin_dinero'
+  Mechanics:
+  - 'currency{m=remove;c=money;a=240000} @Self'
+  - 'command{c="lp user {caster_name} permission set hornorapido.4 true";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.blastfurnace.fire_crackle";volume=1;pitch=1} @Self'
+  - 'playsound{sound="minecraft:entity.player.levelup";volume=0.8;pitch=1.3} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#C9CDD6>Has desbloqueado <#22E36A>Horno Rápido IV<#C9CDD6>: tus hornos cocinan un <#7FFF9E>100%<#C9CDD6> más rápido."} @Self'
+  - 'command{c="core-menu menuHornos {caster_name}";runas=console} @Self'
+horno_boton_5:
+  Conditions:
+  - 'Permission{p=hornorapido.5} trueElse horno_boton_5_bloqueado'
+  Mechanics:
+  - 'itemstack{source="vanilla";material=lime_stained_glass_pane;amount=5;name="<white><glyph:checkmark> <gradient:#7FFF9E:#22E36A>Horno Rápido V</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#7FFF9E>+150%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#7FFF9E>40%, , <#22E36A>✔ Desbloqueado";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_boton_5_bloqueado:
+  Mechanics:
+  - 'itemstack{source="vanilla";material=red_stained_glass_pane;amount=5;name="<white><glyph:warning> <gradient:#FF8A8A:#FF3B3B>Horno Rápido V</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#FFB300>+150%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#FFB300>40%, <white><glyph:gold_coin> <#E6E8EE>Precio: <#FFD36B>330.000 €, <#9EA3AE>Requiere el nivel IV, , <white><glyph:raton_izq> <#7FB2FF>Clic para desbloquear";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_comprar_5:
+  Conditions:
+  - 'Permission{p=hornorapido.5} falseElse horno_ya_tienes'
+  - 'Permission{p=hornorapido.4} trueElse horno_orden'
+  - 'currency{m=check;c=money;a=330000} falseElse horno_sin_dinero'
+  Mechanics:
+  - 'currency{m=remove;c=money;a=330000} @Self'
+  - 'command{c="lp user {caster_name} permission set hornorapido.5 true";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.blastfurnace.fire_crackle";volume=1;pitch=1} @Self'
+  - 'playsound{sound="minecraft:entity.player.levelup";volume=0.8;pitch=1.3} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#C9CDD6>Has desbloqueado <#22E36A>Horno Rápido V<#C9CDD6>: tus hornos cocinan un <#7FFF9E>150%<#C9CDD6> más rápido."} @Self'
+  - 'command{c="core-menu menuHornos {caster_name}";runas=console} @Self'
+horno_boton_6:
+  Conditions:
+  - 'Permission{p=hornorapido.6} trueElse horno_boton_6_bloqueado'
+  Mechanics:
+  - 'itemstack{source="vanilla";material=lime_stained_glass_pane;amount=6;name="<white><glyph:checkmark> <gradient:#7FFF9E:#22E36A>Horno Rápido VI</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#7FFF9E>+233%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#7FFF9E>30%, , <#22E36A>✔ Desbloqueado";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_boton_6_bloqueado:
+  Mechanics:
+  - 'itemstack{source="vanilla";material=red_stained_glass_pane;amount=6;name="<white><glyph:warning> <gradient:#FF8A8A:#FF3B3B>Horno Rápido VI</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#FFB300>+233%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#FFB300>30%, <white><glyph:gold_coin> <#E6E8EE>Precio: <#FFD36B>450.000 €, <#9EA3AE>Requiere el nivel V, , <white><glyph:raton_izq> <#7FB2FF>Clic para desbloquear";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_comprar_6:
+  Conditions:
+  - 'Permission{p=hornorapido.6} falseElse horno_ya_tienes'
+  - 'Permission{p=hornorapido.5} trueElse horno_orden'
+  - 'currency{m=check;c=money;a=450000} falseElse horno_sin_dinero'
+  Mechanics:
+  - 'currency{m=remove;c=money;a=450000} @Self'
+  - 'command{c="lp user {caster_name} permission set hornorapido.6 true";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.blastfurnace.fire_crackle";volume=1;pitch=1} @Self'
+  - 'playsound{sound="minecraft:entity.player.levelup";volume=0.8;pitch=1.3} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#C9CDD6>Has desbloqueado <#22E36A>Horno Rápido VI<#C9CDD6>: tus hornos cocinan un <#7FFF9E>233%<#C9CDD6> más rápido."} @Self'
+  - 'command{c="core-menu menuHornos {caster_name}";runas=console} @Self'
+horno_boton_7:
+  Conditions:
+  - 'Permission{p=hornorapido.7} trueElse horno_boton_7_bloqueado'
+  Mechanics:
+  - 'itemstack{source="vanilla";material=lime_stained_glass_pane;amount=7;name="<white><glyph:checkmark> <gradient:#7FFF9E:#22E36A>Horno Rápido VII</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#7FFF9E>+355%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#7FFF9E>22%, , <#22E36A>✔ Desbloqueado";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_boton_7_bloqueado:
+  Mechanics:
+  - 'itemstack{source="vanilla";material=red_stained_glass_pane;amount=7;name="<white><glyph:warning> <gradient:#FF8A8A:#FF3B3B>Horno Rápido VII</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#FFB300>+355%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#FFB300>22%, <white><glyph:gold_coin> <#E6E8EE>Precio: <#FFD36B>600.000 €, <#9EA3AE>Requiere el nivel VI, , <white><glyph:raton_izq> <#7FB2FF>Clic para desbloquear";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_comprar_7:
+  Conditions:
+  - 'Permission{p=hornorapido.7} falseElse horno_ya_tienes'
+  - 'Permission{p=hornorapido.6} trueElse horno_orden'
+  - 'currency{m=check;c=money;a=600000} falseElse horno_sin_dinero'
+  Mechanics:
+  - 'currency{m=remove;c=money;a=600000} @Self'
+  - 'command{c="lp user {caster_name} permission set hornorapido.7 true";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.blastfurnace.fire_crackle";volume=1;pitch=1} @Self'
+  - 'playsound{sound="minecraft:entity.player.levelup";volume=0.8;pitch=1.3} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#C9CDD6>Has desbloqueado <#22E36A>Horno Rápido VII<#C9CDD6>: tus hornos cocinan un <#7FFF9E>355%<#C9CDD6> más rápido."} @Self'
+  - 'command{c="core-menu menuHornos {caster_name}";runas=console} @Self'
+horno_boton_8:
+  Conditions:
+  - 'Permission{p=hornorapido.8} trueElse horno_boton_8_bloqueado'
+  Mechanics:
+  - 'itemstack{source="vanilla";material=lime_stained_glass_pane;amount=8;name="<white><glyph:checkmark> <gradient:#7FFF9E:#22E36A>Horno Rápido VIII</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#7FFF9E>+567%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#7FFF9E>15%, , <#22E36A>✔ Desbloqueado";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_boton_8_bloqueado:
+  Mechanics:
+  - 'itemstack{source="vanilla";material=red_stained_glass_pane;amount=8;name="<white><glyph:warning> <gradient:#FF8A8A:#FF3B3B>Horno Rápido VIII</gradient>";lore=" , <white><glyph:pack1_up> <#E6E8EE>Velocidad: <#FFB300>+567%, <white><glyph:sand_clock> <#E6E8EE>Tiempo de cocción: <#FFB300>15%, <white><glyph:gold_coin> <#E6E8EE>Precio: <#FFD36B>800.000 €, <#9EA3AE>Requiere el nivel VII, , <white><glyph:raton_izq> <#7FB2FF>Clic para desbloquear";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+horno_comprar_8:
+  Conditions:
+  - 'Permission{p=hornorapido.8} falseElse horno_ya_tienes'
+  - 'Permission{p=hornorapido.7} trueElse horno_orden'
+  - 'currency{m=check;c=money;a=800000} falseElse horno_sin_dinero'
+  Mechanics:
+  - 'currency{m=remove;c=money;a=800000} @Self'
+  - 'command{c="lp user {caster_name} permission set hornorapido.8 true";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.blastfurnace.fire_crackle";volume=1;pitch=1} @Self'
+  - 'playsound{sound="minecraft:entity.player.levelup";volume=0.8;pitch=1.3} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#C9CDD6>Has desbloqueado <#22E36A>Horno Rápido VIII<#C9CDD6>: tus hornos cocinan un <#7FFF9E>567%<#C9CDD6> más rápido."} @Self'
+  - 'command{c="core-menu menuHornos {caster_name}";runas=console} @Self'
+horno_ya_tienes:
+  Mechanics:
+  - 'playsound{sound="minecraft:block.note_block.hat";volume=1;pitch=1.4} @Self'
+horno_orden:
+  Mechanics:
+  - 'playsound{sound="minecraft:entity.villager.no";volume=1;pitch=1} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#FF6B6B>Desbloquea primero el nivel anterior."} @Self'
+horno_sin_dinero:
+  Mechanics:
+  - 'playsound{sound="minecraft:entity.villager.no";volume=1;pitch=1} @Self'
+  - 'message{m="<dark_gray>┃ <#FFB347><bold>Hornos</bold> <dark_gray>» <#FF6B6B>No tienes suficiente dinero para este nivel."} @Self'
+opciones_hornos_click:
+  Mechanics:
+  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'command{c="core-menu menuHornos {caster_name}";runas=console} @Self'

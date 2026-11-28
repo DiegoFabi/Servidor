@@ -183,16 +183,29 @@ menuOpciones:
       shift_right_click:
         Scripts:
         - opciones_duelos_click
-    relleno:
+    hornos:
       location: top
       slots:
       - 7
       source: vanilla
-      material: gray_stained_glass_pane
-      name: ' '
+      material: blast_furnace
+      name: <white><glyph:settings> <gradient:#FFE29A:#FFB347>Hornos Rápidos</gradient>
+      lore:
+      - <#C9CDD6>Mejora la velocidad de todos
+      - <#C9CDD6>tus hornos en 8 niveles.
+      - ''
+      - '<white><glyph:settings> <#E6E8EE>Comando: <#FFD36B>/hornos'
+      - ''
+      - <white><glyph:raton_izq> <#7FB2FF>Clic para abrir
       flags:
       - HIDE_ATTRIBUTES
       - HIDE_ADDITIONAL_TOOLTIP
+      left_click:
+        Scripts:
+        - opciones_hornos_click
+      right_click:
+        Scripts:
+        - opciones_hornos_click
     volver:
       location: top
       slots:

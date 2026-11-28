@@ -1,0 +1,109 @@
+# Hornos Rápidos por jugador (1 fila): 8 niveles que aceleran todos tus hornos,
+# altos hornos y ahumadores. Rojo = bloqueado (clic para desbloquear), verde = desbloqueado.
+# El nivel es un permiso (hornorapido.N) y la velocidad la aplica Skript (servidor/hornos.sk)
+# según el nivel de quien puso el objeto en el horno.
+menuHornos:
+  permission: ''
+  bottom_inventory: false
+  name: '<black>Hornos Rápidos'
+  size: 1
+  fill_material: AIR
+  enable_animation: false
+  buttons:
+    horno_1:
+      location: top
+      slots: [ 0 ]
+      dynamic_button: horno_boton_1
+      left_click:
+        Scripts:
+        - horno_comprar_1
+      right_click:
+        Scripts:
+        - horno_comprar_1
+    horno_2:
+      location: top
+      slots: [ 1 ]
+      dynamic_button: horno_boton_2
+      left_click:
+        Scripts:
+        - horno_comprar_2
+      right_click:
+        Scripts:
+        - horno_comprar_2
+    horno_3:
+      location: top
+      slots: [ 2 ]
+      dynamic_button: horno_boton_3
+      left_click:
+        Scripts:
+        - horno_comprar_3
+      right_click:
+        Scripts:
+        - horno_comprar_3
+    horno_4:
+      location: top
+      slots: [ 3 ]
+      dynamic_button: horno_boton_4
+      left_click:
+        Scripts:
+        - horno_comprar_4
+      right_click:
+        Scripts:
+        - horno_comprar_4
+    horno_5:
+      location: top
+      slots: [ 4 ]
+      dynamic_button: horno_boton_5
+      left_click:
+        Scripts:
+        - horno_comprar_5
+      right_click:
+        Scripts:
+        - horno_comprar_5
+    horno_6:
+      location: top
+      slots: [ 5 ]
+      dynamic_button: horno_boton_6
+      left_click:
+        Scripts:
+        - horno_comprar_6
+      right_click:
+        Scripts:
+        - horno_comprar_6
+    horno_7:
+      location: top
+      slots: [ 6 ]
+      dynamic_button: horno_boton_7
+      left_click:
+        Scripts:
+        - horno_comprar_7
+      right_click:
+        Scripts:
+        - horno_comprar_7
+    horno_8:
+      location: top
+      slots: [ 7 ]
+      dynamic_button: horno_boton_8
+      left_click:
+        Scripts:
+        - horno_comprar_8
+      right_click:
+        Scripts:
+        - horno_comprar_8
+    info:
+      location: top
+      slots: [ 8 ]
+      source: vanilla
+      material: blast_furnace
+      name: '<white><glyph:settings> <gradient:#FFE29A:#FFB347>Hornos Rápidos</gradient>'
+      lore:
+      - '<#C9CDD6>Cada nivel hace que tus hornos,'
+      - '<#C9CDD6>altos hornos y ahumadores cocinen'
+      - '<#C9CDD6>más rápido. Cuenta el nivel de'
+      - '<#C9CDD6>quien pone el objeto a cocinar.'
+      - ''
+      - '<#22E36A>■ <#9EA3AE>Verde: desbloqueado'
+      - '<#FF3B3B>■ <#9EA3AE>Rojo: clic para desbloquear'
+      flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP

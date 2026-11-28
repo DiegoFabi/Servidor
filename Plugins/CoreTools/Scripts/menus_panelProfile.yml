@@ -89,3 +89,51 @@ pf_boton_botas:
 pf_boton_botas_puesto:
   Mechanics:
   - 'itemstack{source="vanilla";material="%coretools_var_player_pf_botas%";amount=1;name="<white><glyph:shield> <gradient:#FFE29A:#FFB347>Botas</gradient>";lore="<#C9CDD6>Lo llevas puesto ahora.";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+
+# Fila inferior del perfil: menús de AuraSkills y opciones (SunLight)
+pf_aura_habilidades_click:
+  Conditions: []
+  Mechanics:
+  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'command{c="skills";runas=player} @Self'
+pf_aura_estadisticas_click:
+  Conditions: []
+  Mechanics:
+  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'command{c="stats";runas=player} @Self'
+pf_aura_ranking_click:
+  Conditions: []
+  Mechanics:
+  - 'closeinventory{} @Self'
+  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'command{c="skills top";runas=player} @Self'
+pf_aura_mana_click:
+  Conditions: []
+  Mechanics:
+  - 'closeinventory{} @Self'
+  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'command{c="mana";runas=player} @Self'
+pf_toggle_mensajes_click:
+  Conditions: []
+  Mechanics:
+  - 'closeinventory{} @Self'
+  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'command{c="pmtoggle";runas=player} @Self'
+pf_toggle_tp_click:
+  Conditions: []
+  Mechanics:
+  - 'closeinventory{} @Self'
+  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'command{c="tptoggle";runas=player} @Self'
+pf_toggle_menciones_click:
+  Conditions: []
+  Mechanics:
+  - 'closeinventory{} @Self'
+  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'command{c="mentions-toggle";runas=player} @Self'
+pf_toggle_phantoms_click:
+  Conditions: []
+  Mechanics:
+  - 'closeinventory{} @Self'
+  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'command{c="phantoms";runas=player} @Self'
