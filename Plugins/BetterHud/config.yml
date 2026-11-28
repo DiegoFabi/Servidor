@@ -36,4 +36,5 @@ legacy-serializer: ampersand
 minecraft-jar-version: bukkit
 remove-default-hotbar: false
 disable-legacy-offset: true
-merge-with-external-resources: true
+# Prueba: BetterHud no se mezcla con el pack de Nexo (ver si el pack de Nexo vuelve a cargar)
+merge-with-external-resources: false
