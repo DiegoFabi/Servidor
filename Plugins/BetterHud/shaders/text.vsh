@@ -5,7 +5,7 @@
 #moj_import <fog.glsl>
 #moj_import <sample_lightmap.glsl>
 
-#if SHADER_VERSION >= 3
+#if SHADER_VERSION >= 2
 #moj_import <dynamictransforms.glsl>
 #moj_import <projection.glsl>
 #moj_import <globals.glsl>
@@ -145,7 +145,7 @@ void main() {
 
     #GenerateOtherMainMethod
 
-#if SHADER_VERSION >= 3
+#if SHADER_VERSION >= 2
     sphericalVertexDistance = fog_spherical_distance(pos);
     cylindricalVertexDistance = fog_cylindrical_distance(pos);
 #else
