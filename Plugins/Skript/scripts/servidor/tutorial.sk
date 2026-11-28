@@ -79,7 +79,8 @@ function tutBarra(p: player):
         if {_p} is not online:
             delete {-tut::barra::%{_u}%}
             stop
-        send action bar "<#FFD36B>✦ Tutorial <dark_gray>• <#C9CDD6>Escribe <#FFD36B><underlined>/Saltar</underlined> <#C9CDD6>para omitirlo" to {_p}
+        if {-tut::espera::%{_u}%} is not set:
+            send action bar "<#FFD36B>✦ Tutorial <dark_gray>• <#C9CDD6>Escribe <#FFD36B><underlined>/Saltar</underlined> <#C9CDD6>para omitirlo" to {_p}
         wait 2 seconds
     delete {-tut::barra::%{_u}%}
 
@@ -97,6 +98,7 @@ on join:
 
 on quit:
     delete {-tut::barra::%uuid of player%}
+    delete {-tut::espera::%uuid of player%}
 
 # Respaldo: si cruza el portal (paso 6) y sale del Lobby, se cierra el tutorial
 on world change:
@@ -111,7 +113,7 @@ on world change:
 
 command /tutorial <text> <offline player> [<integer>]:
     executable by: console
-    usage: /tutorial <iniciar|paso|terminar|historia> <jugador> [número]
+    usage: /tutorial <iniciar|espera|paso|terminar|historia> <jugador> [número]
     trigger:
         set {_u} to uuid of arg-2
         if arg-1 is "iniciar":
@@ -119,6 +121,12 @@ command /tutorial <text> <offline player> [<integer>]:
             arg-2 is online
             set {_p} to "%arg-2%" parsed as player
             tutBarra({_p})
+        else if arg-1 is "espera":
+            # 1 = pantalla "Presiona (F)": F libre para Typewriter y sin /saltar
+            if arg-3 is 1:
+                set {-tut::espera::%{_u}%} to true
+            else:
+                delete {-tut::espera::%{_u}%}
         else if arg-1 is "paso":
             arg-3 is set
             {tutorial::%{_u}%} is set
@@ -149,6 +157,11 @@ command /tutorial <text> <offline player> [<integer>]:
 on command:
     {tutorial::%uuid of player%} is set
     set {_c} to lowercase command
+    # En la pantalla "Presiona (F)" no se puede saltar el tutorial
+    if {-tut::espera::%uuid of player%} is set:
+        if {_c} is "saltar" or "skip":
+            cancel event
+            stop
     # Comandos del tutorial y de AuthMe (sin /login el jugador quedaría atrapado)
     if {_c} is "saltar", "skip", "historia", "tutorialinicio" or "tutorialfin":
         stop
@@ -182,6 +195,8 @@ on pick up:
 
 on swap hand items:
     {tutorial::%uuid of player%} < 3
+    # La F de "Presiona (F)" la recoge Typewriter (ignora eventos ya cancelados)
+    {-tut::espera::%uuid of player%} is not set
     cancel event
 
 on inventory click:
