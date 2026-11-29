@@ -1,0 +1,167 @@
+# ============================================================
+#  marcador_objetivo.sk - Marcador de objetivo (sustituye a los road networks)
+#
+#  Un texto flotante (icono + "123 m") que solo ve su jugador, encima del
+#  NPC al que tiene que ir y visible a través de los bloques:
+#   - NPC a más de 24 bloques: el marcador va a 24 bloques en la línea
+#     jugador -> NPC, así en pantalla queda justo sobre el NPC y siempre
+#     del mismo tamaño (no carga chunks lejanos).
+#   - NPC a menos de 24 bloques: va encima de su holograma (columna "alto").
+#   - A menos de 6 bloques desaparece; vuelve al alejarse a más de 8.
+#   - Se oculta en cinemáticas, diálogos, muerto, en espectador o si el
+#     NPC está en otro mundo.
+#
+#  Quién decide el objetivo: TypeWriter, con trigger_audience en sus guías
+#  (página marcador_objetivo):
+#    /guia poner <jugador> <npc>     al entrar en la audiencia de la guía
+#    /guia quitar <jugador> <npc>    al salir
+#    /guia pausa <jugador> <cine|dialogo> <1|0>
+#  Si hay varias guías activas, manda la última que se puso.
+#
+#  Rendimiento: solo trabaja para jugadores con objetivo (una entidad por
+#  jugador, recolocada cada 2 ticks con movimiento suave); sin pathfinding.
+# ============================================================
+
+options:
+    ocultar: 6
+    mostrar: 8
+    lejos: 24
+    # Icono único (glyph pack1_pin de Nexo, fuente nexo:default)
+    icono: <font:nexo:default>ꐥ</font>
+    escala: 3
+
+# ---------- NPCs: id, mundo, x, y, z (pies) y alto del marcador sobre los pies ----------
+on load:
+    delete {-mo::npc::*}
+    delete {-mo::alto::*}
+    moNpc("king", "Lobby", 54.5, 32, -12.5, 3.4)
+    moNpc("eco", "Lobby", 118.5, 34.6, 31.5, 5.4)
+    moNpc("guardia", "Lobby", 9.5, 24, 1.5, 3.4)
+    moNpc("portal", "Lobby", 13.5, 19, -14.5, 8.3)
+    moNpc("herrero", "Lobby", -49.5, 25, -37.5, 3.6)
+    moNpc("chamana", "Lobby", -23.5, 24, -2.5, 3.6)
+    moNpc("granjero", "Lobby", 119.5, 30, -40.5, 3.6)
+    # Marcadores que hubieran quedado de antes de un reinicio
+    execute console command "kill @e[type=minecraft:text_display,tag=mo_marcador]"
+
+function moNpc(id: text, w: text, x: number, y: number, z: number, alto: number):
+    set {-mo::npc::%{_id}%} to location({_x}, {_y}, {_z}, world {_w})
+    set {-mo::alto::%{_id}%} to {_alto}
+
+# ---------- Comando que usa TypeWriter ----------
+command /guia <text> <player> [<text>] [<integer>]:
+    executable by: console
+    usage: /guia <poner|quitar|pausa> <jugador> <npc|cine|dialogo> [1|0]
+    trigger:
+        set {_u} to uuid of arg-2
+        if arg-1 is "poner":
+            {-mo::npc::%arg-3%} is set
+            add arg-3 to {-mo::lista::%{_u}%::*}
+        else if arg-1 is "quitar":
+            # quita una vez ese npc (otras guías al mismo npc siguen)
+            loop {-mo::lista::%{_u}%::*}:
+                if loop-value is arg-3:
+                    delete {-mo::lista::%{_u}%::%loop-index%}
+                    exit loop
+            if size of {-mo::lista::%{_u}%::*} is 0:
+                moBorrar(arg-2)
+        else if arg-1 is "pausa":
+            if arg-4 is 1:
+                set {-mo::pausa::%{_u}%::%arg-3%} to true
+            else:
+                delete {-mo::pausa::%{_u}%::%arg-3%}
+
+# ---------- Entidad del marcador ----------
+function moBorrar(p: player):
+    set {_u} to uuid of {_p}
+    {-mo::ent::%{_u}%} is set
+    delete entity within {-mo::ent::%{_u}%}
+    delete {-mo::ent::%{_u}%}
+    delete {-mo::m::%{_u}%}
+
+function moCrear(p: player, l: location):
+    set {_u} to uuid of {_p}
+    spawn text display at {_l}:
+        set {_e} to entity
+    set {-mo::ent::%{_u}%} to {_e}
+    # Sin fondo, con sombra, a través de bloques, brillo máximo y movimiento suave
+    execute console command "data merge entity %uuid of {_e}% {Tags:[""mo_marcador""],billboard:""center"",see_through:1b,shadow:1b,background:0,brightness:{block:15,sky:15},teleport_duration:2,view_range:8f,alignment:""center""}"
+    # Solo lo ve su jugador
+    loop all players:
+        if loop-player is not {_p}:
+            hide {_e} from loop-player
+
+function moTick(p: player):
+    set {_u} to uuid of {_p}
+    set {_id} to last element of {-mo::lista::%{_u}%::*}
+    if {_id} is not set:
+        moBorrar({_p})
+        stop
+    if {-mo::pausa::%{_u}%::*} is set:
+        moBorrar({_p})
+        stop
+    if {_p} is dead:
+        moBorrar({_p})
+        stop
+    if gamemode of {_p} is spectator:
+        moBorrar({_p})
+        stop
+    set {_t} to {-mo::npc::%{_id}%}
+    if world of {_t} is not world of {_p}:
+        moBorrar({_p})
+        stop
+    set {_d} to distance between {_p} and {_t}
+    # Desaparece a menos de 6 bloques y vuelve a más de 8 (sin parpadeo)
+    if {-mo::ent::%{_u}%} is set:
+        if {_d} < {@ocultar}:
+            moBorrar({_p})
+            stop
+    else if {_d} < {@mostrar}:
+        stop
+    set {_top} to {_t} ~ vector(0, {-mo::alto::%{_id}%}, 0)
+    set {_ojo} to head location of {_p}
+    set {_dt} to distance between {_ojo} and {_top}
+    if {_dt} > {@lejos}:
+        set {_v} to vector from {_ojo} to {_top}
+        set vector length of {_v} to {@lejos}
+        set {_pos} to {_ojo} ~ {_v}
+        set {_s} to {@escala}
+    else:
+        set {_pos} to {_top}
+        set {_s} to max(0.9, {@escala} * {_dt} / {@lejos})
+    if {-mo::ent::%{_u}%} is not set:
+        moCrear({_p}, {_pos})
+    else if world of {-mo::ent::%{_u}%} is not world of {_p}:
+        moBorrar({_p})
+        moCrear({_p}, {_pos})
+    else:
+        teleport {-mo::ent::%{_u}%} to {_pos}
+    set display scale of {-mo::ent::%{_u}%} to vector({_s}, {_s}, {_s})
+    # El texto solo se reescribe cuando cambian los metros
+    set {_m} to rounded {_d}
+    if "%{-mo::m::%{_u}%}%" is not "%{_m}%":
+        set {-mo::m::%{_u}%} to {_m}
+        set text of {-mo::ent::%{_u}%} to "{@icono}%nl%<white>%{_m}% m"
+
+every 2 ticks:
+    loop all players:
+        if {-mo::lista::%uuid of loop-player%::*} is set:
+            moTick(loop-player)
+
+# ---------- Entradas, salidas y visibilidad ----------
+on join:
+    # Los marcadores de los demás no se ven
+    loop {-mo::ent::*}:
+        hide loop-value from player
+    # Por si quedó alguno suelto cerca tras una caída del servidor
+    wait 1 second
+    player is online
+    loop all text displays in radius 48 around player:
+        if loop-entity has scoreboard tag "mo_marcador":
+            if {-mo::ent::*} does not contain loop-entity:
+                kill loop-entity
+
+on quit:
+    moBorrar(player)
+    delete {-mo::lista::%uuid of player%::*}
+    delete {-mo::pausa::%uuid of player%::*}
