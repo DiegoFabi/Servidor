@@ -2,6 +2,8 @@
 # Sustituye al "speak" de MythicMobs (salía oscuro y con fondo): brillo máximo,
 # sin fondo y con sombra. Uno por NPC (el anterior se borra al hablar de nuevo),
 # dura 4,5 s y se borra solo si deja de ir montado.
+# Translation 1.3: el NPC base es un cerdo (montura a ~0,9) y el modelo mide ~2
+# bloques; así el texto queda encima de la cabeza.
 scene_bocadillo:
   Type: TEXT_DISPLAY
   DisplayOptions:
@@ -13,7 +15,7 @@ scene_bocadillo:
     Shadowed: true
     Alignment: CENTER
     Scale: 0.6,0.6,0.6
-    Translation: 0,0.45,0
+    Translation: 0,1.3,0
     ViewRange: 0.25
   Options:
     Despawn: true
