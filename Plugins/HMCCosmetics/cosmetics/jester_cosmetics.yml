@@ -1,5 +1,5 @@
 # Jester Cosmetics (iplexity). El globo usa el modelo de ModelEngine:
-#  ModelEngine/blueprints/jester_cosmetics/jester_balloon.bbmodel
+#  ModelEngine/blueprints/Utils/jester_balloon.bbmodel
 # Permiso: hmccosmetics.<id>
 jester_balloon:
   slot: BALLOON

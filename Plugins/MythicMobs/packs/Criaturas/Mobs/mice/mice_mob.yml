@@ -1,4 +1,4 @@
-# Mice Pack (RopeFire) - ratones con modelo de ModelEngine (blueprints/mice).
+# Mice Pack (RopeFire) - ratones con modelo de ModelEngine (blueprints/Utils).
 # Se alimentan con Queso Suizo (item 'swiss') y crían. Spawn: RandomSpawns/mice.
 #Black Mouse
 black_mouse:

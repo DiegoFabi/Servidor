@@ -2,7 +2,7 @@ Name: ForestDepths
 Description:
 - Forest Depths Bundle - jefe Forest Spirit (con Shaman, Lost Explorer, Flying Skull, totems)
 - y enemigos Feral Spirit, Ram Rider y Wendigo.
-- Modelos en ModelEngine/blueprints/ForestDepths/{Boss,Enemies}.
+- Modelos en ModelEngine/blueprints/ForestDepths.
 Author: Unknown
 URL: Unknown
 Version: 1.0.0

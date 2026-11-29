@@ -1,4 +1,4 @@
-# Skin al azar para cada NPC de Scenes (skin_1..skin_27 en ModelEngine/blueprints/Scenes/Scenes/Skins).
+# Skin al azar para cada NPC de Scenes (skin_1..skin_27 en ModelEngine/blueprints/Scenes/Skins).
 # Solo se elige una vez: se guarda en global.skin<uuid> igual que el editor de Scenes.
 scene_skin_azar:
   Conditions:

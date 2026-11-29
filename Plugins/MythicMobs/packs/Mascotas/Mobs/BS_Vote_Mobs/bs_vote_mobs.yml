@@ -1,4 +1,4 @@
-# Mascotas de votación (Bisect Studios). Modelos: ModelEngine/blueprints/VoteMobs. Mascotas: MCPets/Pets/VoteMobs
+# Mascotas de votación (Bisect Studios). Modelos: ModelEngine/blueprints/CompanionsPets. Mascotas: MCPets/Pets/VoteMobs
 BS_Vote_Armadillo:
   Type: PIG
   Display: '<gradient:#C9A27A:#8B6B4A>Armadillo</gradient>'
