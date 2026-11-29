@@ -110,7 +110,7 @@ sounds:
   - minecraft:custom/mobs/embandit1/banditem_hurtbad3.ogg
 - id: embandits1:custom.embandit1.channelattack
   sounds:
-  - minecraft:custom/mobs/embandit1/channelattack1.ogg
+  - minecraft:custom/mobs/embandit1/channelattack.ogg
   - minecraft:custom/mobs/embandit1/channelattack2.ogg
 - id: embandits1:custom.embandit1.emweaponclash
   sounds:
@@ -130,33 +130,34 @@ sounds:
   - minecraft:custom/mobs/embandit1/macewindup2.ogg
 - id: embandits1:custom.embandit1.slashhita
   sounds:
-  - minecraft:custom/mobs/fallenhero/slashhit1.ogg
-  - minecraft:custom/mobs/fallenhero/slashhit2.ogg
-  - minecraft:custom/mobs/fallenhero/slashhit3.ogg
+  - minecraft:custom/mobs/embandit1/slashhit1.ogg
+  - minecraft:custom/mobs/embandit1/slashhit2.ogg
 - id: embandits1:custom.embandit1.slashhitb
   sounds:
-  - minecraft:custom/mobs/fallenhero/slashhitb1.ogg
-  - minecraft:custom/mobs/fallenhero/slashhitb2.ogg
-  - minecraft:custom/mobs/fallenhero/slashhitb3.ogg
+  - minecraft:custom/mobs/embandit1/slashhitb1.ogg
+  - minecraft:custom/mobs/embandit1/slashhitb2.ogg
+  - minecraft:custom/mobs/embandit1/slashhitb3.ogg
+  - minecraft:custom/mobs/embandit1/slashhitb4.ogg
 - id: embandits1:custom.embandit1.herostun
   sounds:
-  - minecraft:custom/spell/fallenhero/stun1.ogg
-  - minecraft:custom/spell/fallenhero/stun2.ogg
+  - minecraft:custom/mobs/embandit1/stun1.ogg
+  - minecraft:custom/mobs/embandit1/stun2.ogg
 - id: embandits1:custom.embandit1.attackwindup
   sounds:
-  - minecraft:custom/mobs/fallenhero/attackwindup1.ogg
-  - minecraft:custom/mobs/fallenhero/attackwindup2.ogg
-  - minecraft:custom/mobs/fallenhero/attackwindup3.ogg
-  - minecraft:custom/mobs/fallenhero/attackwindup4.ogg
+  - minecraft:custom/mobs/embandit1/attackwindup1.ogg
+  - minecraft:custom/mobs/embandit1/attackwindup2.ogg
+  - minecraft:custom/mobs/embandit1/attackwindup3.ogg
+  - minecraft:custom/mobs/embandit1/attackwindup4.ogg
 - id: embandits1:custom.embandit1.attack4reaper
   sounds:
-  - minecraft:custom/spell/fallenreaper/attack4reaper1.ogg
-  - minecraft:custom/spell/fallenhero/attack4reaper2.ogg
-  - minecraft:custom/spell/fallenhero/attack4reaper3.ogg
+  - minecraft:custom/mobs/embandit1/attack4reaper1.ogg
+  - minecraft:custom/mobs/embandit1/attack4reaper2.ogg
+  - minecraft:custom/mobs/embandit1/attack4reaper3.ogg
 - id: embandits1:custom.embandit1.grandslashcast
   sounds:
-  - minecraft:custom/spell/fallenhero/granslashcast1.ogg
-  - minecraft:custom/spell/fallenhero/granslashcast2.ogg
+  - minecraft:custom/mobs/embandit1/granslashcast1.ogg
+  - minecraft:custom/mobs/embandit1/granslashcast2.ogg
+  - minecraft:custom/mobs/embandit1/granslashcast3.ogg
 - id: nexo:ruleta.spin
   sound: nexo:ruleta/ruleta.ogg
   volume: 1.0
