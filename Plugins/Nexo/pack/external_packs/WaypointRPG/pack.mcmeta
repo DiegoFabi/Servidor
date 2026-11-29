@@ -1,0 +1,23 @@
+{
+  "pack": {
+    "description": "Shaders del marcador de objetivo (WaypointRPG) solo para 1.21.9-1.21.11",
+    "pack_format": 46,
+    "supported_formats": {
+      "min_inclusive": 46,
+      "max_inclusive": 99
+    }
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "waypointrpg_1_21_9",
+        "min_format": 75,
+        "max_format": 84,
+        "formats": {
+          "min_inclusive": 75,
+          "max_inclusive": 84
+        }
+      }
+    ]
+  }
+}
