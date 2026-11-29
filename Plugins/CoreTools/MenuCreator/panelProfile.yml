@@ -354,17 +354,7 @@ panelProfile:
       location: top
       slots:
       - 40
-      source: nexo
-      id: icono_perfil_mensajes
-      name: '<white><glyph:envelope> <gradient:#FFE29A:#FFB347>Mensajes Privados</gradient>'
-      lore:
-      - '<#C9CDD6>Activa o desactiva los'
-      - '<#C9CDD6>mensajes privados (/msg).'
-      - ''
-      - '<white><glyph:raton_izq> <#7FB2FF>Clic para alternar'
-      flags:
-      - HIDE_ATTRIBUTES
-      - HIDE_ADDITIONAL_TOOLTIP
+      dynamic_button: pf_boton_mensajes
       left_click:
         Scripts:
         - pf_toggle_mensajes_click
@@ -375,17 +365,7 @@ panelProfile:
       location: top
       slots:
       - 41
-      source: nexo
-      id: icono_perfil_tp
-      name: '<white><glyph:castle_entrance> <gradient:#FFE29A:#FFB347>Peticiones de TP</gradient>'
-      lore:
-      - '<#C9CDD6>Activa o desactiva las'
-      - '<#C9CDD6>peticiones de teletransporte.'
-      - ''
-      - '<white><glyph:raton_izq> <#7FB2FF>Clic para alternar'
-      flags:
-      - HIDE_ATTRIBUTES
-      - HIDE_ADDITIONAL_TOOLTIP
+      dynamic_button: pf_boton_tp
       left_click:
         Scripts:
         - pf_toggle_tp_click
@@ -396,41 +376,21 @@ panelProfile:
       location: top
       slots:
       - 42
-      source: nexo
-      id: icono_perfil_menciones
-      name: '<white><glyph:person> <gradient:#FFE29A:#FFB347>Menciones</gradient>'
-      lore:
-      - '<#C9CDD6>Activa o desactiva el aviso'
-      - '<#C9CDD6>cuando te mencionan en el chat.'
-      - ''
-      - '<white><glyph:raton_izq> <#7FB2FF>Clic para alternar'
-      flags:
-      - HIDE_ATTRIBUTES
-      - HIDE_ADDITIONAL_TOOLTIP
+      dynamic_button: pf_boton_menciones
       left_click:
         Scripts:
         - pf_toggle_menciones_click
       right_click:
         Scripts:
         - pf_toggle_menciones_click
-    toggle_phantoms:
+    toggle_marcador:
       location: top
       slots:
       - 43
-      source: nexo
-      id: icono_perfil_phantoms
-      name: '<white><glyph:skull> <gradient:#FFE29A:#FFB347>Phantoms</gradient>'
-      lore:
-      - '<#C9CDD6>Activa o desactiva que te'
-      - '<#C9CDD6>persigan los phantoms de noche.'
-      - ''
-      - '<white><glyph:raton_izq> <#7FB2FF>Clic para alternar'
-      flags:
-      - HIDE_ATTRIBUTES
-      - HIDE_ADDITIONAL_TOOLTIP
+      dynamic_button: pf_boton_marcador
       left_click:
         Scripts:
-        - pf_toggle_phantoms_click
+        - pf_toggle_marcador_click
       right_click:
         Scripts:
-        - pf_toggle_phantoms_click
+        - pf_toggle_marcador_click

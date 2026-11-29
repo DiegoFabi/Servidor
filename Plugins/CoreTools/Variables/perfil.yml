@@ -12,3 +12,17 @@ pf_piernas:
 pf_botas:
   type: string
   default: 'armor_stand'
+# Estado de los botones de opción del perfil (1 = activado, 0 = desactivado).
+# Los cambia el propio botón al pulsarlo (Scripts/menus_panelProfile.yml).
+pf_t_mensajes:
+  type: string
+  default: '1'
+pf_t_tp:
+  type: string
+  default: '1'
+pf_t_menciones:
+  type: string
+  default: '1'
+pf_t_marcador:
+  type: string
+  default: '1'

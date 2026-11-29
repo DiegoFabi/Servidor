@@ -113,27 +113,94 @@ pf_aura_mana_click:
   - 'closeinventory{} @Self'
   - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
   - 'command{c="mana";runas=player} @Self'
+
+# ---------- Botones de opción (fila inferior): verde = activado ----------
+# Cada uno guarda su estado en pf_t_<nombre> y vuelve a abrir el perfil para verlo al momento.
+pf_boton_mensajes:
+  Conditions:
+  - 'comparator{v1="%coretools_var_player_pf_t_mensajes%";v2="1"} trueElse pf_boton_mensajes_off'
+  Mechanics:
+  - 'itemstack{source="nexo";id="icono_perfil_mensajes_on";amount=1;name="<white><glyph:envelope> <gradient:#7CFF8A:#3DDC5F>Mensajes Privados</gradient>";lore="<#C9CDD6>Recibir mensajes privados (/msg)., ,<#7CFF8A>● Activado, ,<white><glyph:raton_izq> <#7FB2FF>Clic para desactivar";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+pf_boton_mensajes_off:
+  Mechanics:
+  - 'itemstack{source="nexo";id="icono_perfil_mensajes";amount=1;name="<white><glyph:envelope> <#9EA3AE>Mensajes Privados";lore="<#C9CDD6>Recibir mensajes privados (/msg)., ,<#FF6B6B>● Desactivado, ,<white><glyph:raton_izq> <#7FB2FF>Clic para activar";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
 pf_toggle_mensajes_click:
-  Conditions: []
+  Conditions:
+  - 'comparator{v1="%coretools_var_player_pf_t_mensajes%";v2="1"} trueElse pf_toggle_mensajes_activar'
   Mechanics:
-  - 'closeinventory{} @Self'
-  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'variable{a=set;v=pf_t_mensajes;va="0"} @Self'
   - 'command{c="pmtoggle";runas=player} @Self'
+  - 'playsound{sound="minecraft:block.note_block.bass";volume=1;pitch=0.8} @Self'
+  - 'command{c="core-menu panelProfile {caster_name}";runas=console} @Self'
+pf_toggle_mensajes_activar:
+  Mechanics:
+  - 'variable{a=set;v=pf_t_mensajes;va="1"} @Self'
+  - 'command{c="pmtoggle";runas=player} @Self'
+  - 'playsound{sound="minecraft:block.note_block.pling";volume=1;pitch=1.4} @Self'
+  - 'command{c="core-menu panelProfile {caster_name}";runas=console} @Self'
+pf_boton_tp:
+  Conditions:
+  - 'comparator{v1="%coretools_var_player_pf_t_tp%";v2="1"} trueElse pf_boton_tp_off'
+  Mechanics:
+  - 'itemstack{source="nexo";id="icono_perfil_tp_on";amount=1;name="<white><glyph:castle_entrance> <gradient:#7CFF8A:#3DDC5F>Peticiones de TP</gradient>";lore="<#C9CDD6>Recibir peticiones de teletransporte., ,<#7CFF8A>● Activado, ,<white><glyph:raton_izq> <#7FB2FF>Clic para desactivar";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+pf_boton_tp_off:
+  Mechanics:
+  - 'itemstack{source="nexo";id="icono_perfil_tp";amount=1;name="<white><glyph:castle_entrance> <#9EA3AE>Peticiones de TP";lore="<#C9CDD6>Recibir peticiones de teletransporte., ,<#FF6B6B>● Desactivado, ,<white><glyph:raton_izq> <#7FB2FF>Clic para activar";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
 pf_toggle_tp_click:
-  Conditions: []
+  Conditions:
+  - 'comparator{v1="%coretools_var_player_pf_t_tp%";v2="1"} trueElse pf_toggle_tp_activar'
   Mechanics:
-  - 'closeinventory{} @Self'
-  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'variable{a=set;v=pf_t_tp;va="0"} @Self'
   - 'command{c="tptoggle";runas=player} @Self'
+  - 'playsound{sound="minecraft:block.note_block.bass";volume=1;pitch=0.8} @Self'
+  - 'command{c="core-menu panelProfile {caster_name}";runas=console} @Self'
+pf_toggle_tp_activar:
+  Mechanics:
+  - 'variable{a=set;v=pf_t_tp;va="1"} @Self'
+  - 'command{c="tptoggle";runas=player} @Self'
+  - 'playsound{sound="minecraft:block.note_block.pling";volume=1;pitch=1.4} @Self'
+  - 'command{c="core-menu panelProfile {caster_name}";runas=console} @Self'
+pf_boton_menciones:
+  Conditions:
+  - 'comparator{v1="%coretools_var_player_pf_t_menciones%";v2="1"} trueElse pf_boton_menciones_off'
+  Mechanics:
+  - 'itemstack{source="nexo";id="icono_perfil_menciones_on";amount=1;name="<white><glyph:person> <gradient:#7CFF8A:#3DDC5F>Menciones</gradient>";lore="<#C9CDD6>Aviso cuando te mencionan en el chat., ,<#7CFF8A>● Activado, ,<white><glyph:raton_izq> <#7FB2FF>Clic para desactivar";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+pf_boton_menciones_off:
+  Mechanics:
+  - 'itemstack{source="nexo";id="icono_perfil_menciones";amount=1;name="<white><glyph:person> <#9EA3AE>Menciones";lore="<#C9CDD6>Aviso cuando te mencionan en el chat., ,<#FF6B6B>● Desactivado, ,<white><glyph:raton_izq> <#7FB2FF>Clic para activar";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
 pf_toggle_menciones_click:
-  Conditions: []
+  Conditions:
+  - 'comparator{v1="%coretools_var_player_pf_t_menciones%";v2="1"} trueElse pf_toggle_menciones_activar'
   Mechanics:
-  - 'closeinventory{} @Self'
-  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
+  - 'variable{a=set;v=pf_t_menciones;va="0"} @Self'
   - 'command{c="mentions-toggle";runas=player} @Self'
-pf_toggle_phantoms_click:
-  Conditions: []
+  - 'playsound{sound="minecraft:block.note_block.bass";volume=1;pitch=0.8} @Self'
+  - 'command{c="core-menu panelProfile {caster_name}";runas=console} @Self'
+pf_toggle_menciones_activar:
   Mechanics:
-  - 'closeinventory{} @Self'
-  - 'playsound{sound="minecraft:block.note_block.banjo";volume=1;pitch=1} @Self'
-  - 'command{c="phantoms";runas=player} @Self'
+  - 'variable{a=set;v=pf_t_menciones;va="1"} @Self'
+  - 'command{c="mentions-toggle";runas=player} @Self'
+  - 'playsound{sound="minecraft:block.note_block.pling";volume=1;pitch=1.4} @Self'
+  - 'command{c="core-menu panelProfile {caster_name}";runas=console} @Self'
+pf_boton_marcador:
+  Conditions:
+  - 'comparator{v1="%coretools_var_player_pf_t_marcador%";v2="1"} trueElse pf_boton_marcador_off'
+  Mechanics:
+  - 'itemstack{source="nexo";id="icono_perfil_marcador_on";amount=1;name="<white><glyph:checkmark> <gradient:#7CFF8A:#3DDC5F>Marcador</gradient>";lore="<#C9CDD6>Ver el marcador del lado derecho., ,<#7CFF8A>● Activado, ,<white><glyph:raton_izq> <#7FB2FF>Clic para desactivar";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+pf_boton_marcador_off:
+  Mechanics:
+  - 'itemstack{source="nexo";id="icono_perfil_marcador";amount=1;name="<white><glyph:checkmark> <#9EA3AE>Marcador";lore="<#C9CDD6>Ver el marcador del lado derecho., ,<#FF6B6B>● Desactivado, ,<white><glyph:raton_izq> <#7FB2FF>Clic para activar";flags="HIDE_ATTRIBUTES,HIDE_ADDITIONAL_TOOLTIP"}'
+pf_toggle_marcador_click:
+  Conditions:
+  - 'comparator{v1="%coretools_var_player_pf_t_marcador%";v2="1"} trueElse pf_toggle_marcador_activar'
+  Mechanics:
+  - 'variable{a=set;v=pf_t_marcador;va="0"} @Self'
+  - 'command{c="typewriter facts set UtIlMaRcAdOrOf1 1 {caster_name}";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.note_block.bass";volume=1;pitch=0.8} @Self'
+  - 'command{c="core-menu panelProfile {caster_name}";runas=console} @Self'
+pf_toggle_marcador_activar:
+  Mechanics:
+  - 'variable{a=set;v=pf_t_marcador;va="1"} @Self'
+  - 'command{c="typewriter facts set UtIlMaRcAdOrOf1 0 {caster_name}";runas=console} @Self'
+  - 'playsound{sound="minecraft:block.note_block.pling";volume=1;pitch=1.4} @Self'
+  - 'command{c="core-menu panelProfile {caster_name}";runas=console} @Self'

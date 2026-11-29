@@ -57,10 +57,39 @@ icono_perfil_menciones:
   Pack:
     texture: iconos/perfil_menciones
     custom_model_data: 1191
-icono_perfil_phantoms:
-  itemname: <white>Phantoms
+icono_perfil_marcador:
+  itemname: <white>Marcador
   material: PAPER
   excludeFromInventory: true
   Pack:
-    texture: iconos/perfil_phantoms
+    texture: iconos/perfil_marcador
     custom_model_data: 1192
+# Botones de opción activados (mismo dibujo en verde)
+icono_perfil_mensajes_on:
+  itemname: <white>Mensajes Privados
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_mensajes_on
+    custom_model_data: 1193
+icono_perfil_tp_on:
+  itemname: <white>Peticiones de TP
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_tp_on
+    custom_model_data: 1194
+icono_perfil_menciones_on:
+  itemname: <white>Menciones
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_menciones_on
+    custom_model_data: 1195
+icono_perfil_marcador_on:
+  itemname: <white>Marcador
+  material: PAPER
+  excludeFromInventory: true
+  Pack:
+    texture: iconos/perfil_marcador_on
+    custom_model_data: 1196
