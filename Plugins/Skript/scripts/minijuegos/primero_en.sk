@@ -1,0 +1,213 @@
+# ============================================================
+#  primero_en.sk - Minijuego "¡El Primero en...!"
+#  Requiere: Skript 2.16+ (boss bars nativas) y Vault (money de CoreTools)
+#
+#  Reto general (no hay que aceptar nada): se anuncia un objetivo y el
+#  primer jugador en cumplirlo gana entre 500 y 1000 monedas al azar.
+#   - Colocar bloques, comer, matar mobs o pescar.
+#   - Dificultad moderada: objetos baratos (nada de netherita, diamante,
+#     ni tierra) y cantidades pequeñas (comer siempre menos de 10).
+#   - 5 minutos. Una boss bar para todos muestra el reto, el líder y el
+#     tiempo que queda. Si nadie lo logra, se anuncia y no hay premio.
+#   - No cuenta en el Lobby ni en MiniGames (tutorial y arenas).
+#
+#  Turno por reloj: cada 90 min con desfase 55 (los demás minijuegos usan
+#  45/0, 60/5 y 90/10: nunca coinciden y quedan al menos 10 min entre ellos).
+#  Respeta también la separación con los demás anuncios (mgLibre/mgMarcar).
+#
+#  Admin: /primeroen iniciar [colocar|comer|matar|pescar] | stop
+#  Rendimiento: los eventos salen en la primera línea si no hay reto
+#  activo o si no es del tipo del reto; solo variables en memoria {-pe::*}.
+# ============================================================
+
+options:
+    min-premio: 500
+    max-premio: 1000
+    # Duración del reto en segundos
+    duracion: 300
+    # Sin colores hex (#) aqui: en las opciones '#' inicia un comentario de Skript
+    prefijo: <gradient:gold:yellow><bold>El Primero</bold></gradient> <dark_gray>»<reset>
+
+# ---------- Retos: "tipo|objetivo|mínimo|máximo|texto" ----------
+# objetivo: tipo de bloque/objeto de Skript (colocar, comer) o de entidad (matar)
+on load:
+    delete {-pe::*}
+    set {-pe::retos::*} to "colocar|cobblestone|10|16|Piedra Labrada", "colocar|oak planks|10|16|Tablones de Roble", "colocar|torch|8|12|Antorchas", "colocar|glass|6|10|Bloques de Cristal", "colocar|stone bricks|6|10|Ladrillos de Piedra", "colocar|white wool|6|10|Lana Blanca", "colocar|crafting table|3|5|Mesas de Crafteo" and "colocar|furnace|2|4|Hornos"
+    add "comer|bread|3|6|Panes", "comer|apple|3|6|Manzanas", "comer|cooked chicken|2|5|Pollos Cocinados", "comer|baked potato|3|6|Patatas Asadas", "comer|carrot|4|8|Zanahorias", "comer|cookie|4|8|Galletas", "comer|melon slice|4|8|Rodajas de Sandía", "comer|sweet berries|5|9|Bayas Dulces" and "comer|cooked cod|2|5|Bacalaos Cocinados" to {-pe::retos::*}
+    add "matar|zombie|3|6|Zombis", "matar|skeleton|3|5|Esqueletos", "matar|spider|3|5|Arañas", "matar|creeper|2|3|Creepers", "matar|cow|3|5|Vacas", "matar|sheep|3|5|Ovejas" and "matar|chicken|4|7|Gallinas" to {-pe::retos::*}
+    add "pescar|pez|2|4|Peces" to {-pe::retos::*}
+
+# ---------- Turno automático ----------
+every 1 minute:
+    mod(floor(unix timestamp of now / 60), 90) is 55
+    {-pe::id} is not set
+    number of all players >= 1
+    loop 20 times:
+        if mgLibre() is true:
+            exit loop
+        wait 30 seconds
+    mgMarcar()
+    {-pe::id} is not set
+    peIniciar()
+
+# ---------- Inicio ----------
+function peIniciar(tipo: text = "aleatorio"):
+    {-pe::id} is not set
+    if {_tipo} is "aleatorio":
+        set {_def} to random element out of {-pe::retos::*}
+    else:
+        loop {-pe::retos::*}:
+            if loop-value starts with "%{_tipo}%|":
+                add loop-value to {_op::*}
+        set {_def} to random element out of {_op::*}
+    {_def} is set
+    set {_d::*} to split {_def} at "|"
+    set {_cant} to random integer between ({_d::3} parsed as integer) and ({_d::4} parsed as integer)
+    set {-pe::tipo} to {_d::1}
+    set {-pe::cantidad} to {_cant}
+    set {-pe::nombre} to {_d::5}
+    if {_d::1} is "matar":
+        set {-pe::entidad} to {_d::2} parsed as entity type
+    else if {_d::1} is not "pescar":
+        set {-pe::item} to {_d::2} parsed as item type
+    if {_d::1} is "colocar":
+        set {_verbo} to "Coloca"
+    else if {_d::1} is "comer":
+        set {_verbo} to "Come"
+    else if {_d::1} is "matar":
+        set {_verbo} to "Mata"
+    else:
+        set {_verbo} to "Pesca"
+    set {-pe::texto} to "%{_verbo}% %{_cant}% %{_d::5}%"
+    set {-pe::premio} to random integer between {@min-premio} and {@max-premio}
+    set {_id} to random integer between 1 and 999999999
+    set {-pe::id} to {_id}
+    set {-pe::fin} to unix timestamp of now + {@duracion}
+    peAnuncio("<white>¡El primero en: <#FFD36B>%{-pe::texto}%</#FFD36B>!", "<#9EA3AE>Premio: <#7FFF9E>$%{-pe::premio}% <dark_gray>• <#9EA3AE>Tienes <#7FDCE6>5 minutos</#7FDCE6>, no hace falta unirse")
+    play sound "block.note_block.pling" with volume 0.6 and pitch 1.4 to all players
+    set {-pe::barra} to a new yellow boss bar with title "":
+        set progress of event-bossbar to 1
+        set style of event-bossbar to 10 notches
+    add all players to viewers of {-pe::barra}
+    # Boss bar: reto, líder y tiempo restante (se actualiza cada segundo)
+    while {-pe::id} = {_id}:
+        set {_queda} to {-pe::fin} - unix timestamp of now
+        if {_queda} <= 0:
+            peAnuncio("<#FF6B6B>⌛ ¡Tiempo agotado!", "<#9EA3AE>Nadie logró: <#FFD36B>%{-pe::texto}%")
+            peLimpiar()
+            stop
+        set {_lider} to "<#9EA3AE>Nadie aún"
+        if {-pe::lider} is set:
+            set {_lider} to "<white>%{-pe::lider}% <#7FFF9E>%{-pe::max}%/%{-pe::cantidad}%"
+        set {_m} to floor({_queda} / 60)
+        set {_s} to mod({_queda}, 60)
+        set {_ss} to "%{_s}%"
+        if {_s} < 10:
+            set {_ss} to "0%{_s}%"
+        set title of {-pe::barra} to "<#FFD36B>%{-pe::texto}% <dark_gray>• <#9EA3AE>Líder: %{_lider}% <dark_gray>• <#7FDCE6>%{_m}%:%{_ss}%"
+        set progress of {-pe::barra} to {_queda} / {@duracion}
+        wait 1 second
+
+function peLimpiar():
+    if {-pe::barra} is set:
+        delete viewers of {-pe::barra}
+    delete {-pe::id}
+    delete {-pe::tipo}
+    delete {-pe::item}
+    delete {-pe::entidad}
+    delete {-pe::cantidad}
+    delete {-pe::nombre}
+    delete {-pe::texto}
+    delete {-pe::premio}
+    delete {-pe::fin}
+    delete {-pe::barra}
+    delete {-pe::lider}
+    delete {-pe::max}
+    delete {-pe::cuenta::*}
+
+function peAnuncio(a: text, b: text):
+    send "" to all players
+    send formatted centrar("<#7FDCE6>— ✧ Anuncios de Eventos ✧ —") to all players
+    send "" to all players
+    send formatted centrar("<#3FD0DE><bold>¡EL PRIMERO EN...!") to all players
+    send "" to all players
+    send formatted centrar({_a}) to all players
+    send formatted centrar({_b}) to all players
+    send "" to all players
+
+# ---------- Progreso ----------
+function peSumar(p: player):
+    {-pe::id} is set
+    set {_w} to "%world of {_p}%"
+    if {_w} is "Lobby" or "MiniGames":
+        stop
+    set {_u} to uuid of {_p}
+    add 1 to {-pe::cuenta::%{_u}%}
+    set {_n} to {-pe::cuenta::%{_u}%}
+    if {_n} > ({-pe::max} ? 0):
+        set {-pe::max} to {_n}
+        set {-pe::lider} to name of {_p}
+    if {_n} < {-pe::cantidad}:
+        play sound "entity.experience_orb.pickup" with volume 0.3 and pitch 1.8 to {_p}
+        stop
+    # Ganador (todo en el hilo principal: nadie más puede cobrar este reto)
+    set {_premio} to {-pe::premio}
+    set {_texto} to {-pe::texto}
+    set {_t} to {@duracion} - ({-pe::fin} - unix timestamp of now)
+    peLimpiar()
+    add {_premio} to {_p}'s balance
+    peAnuncio("<#FFD36B>¡<white>%name of {_p}%<#FFD36B> fue el primero!", "<#9EA3AE>Reto: <white>%{_texto}% <dark_gray>• <#9EA3AE>Premio: <#7FFF9E>+$%{_premio}% <dark_gray>• <#9EA3AE>Tiempo: <#7FDCE6>%{_t}% s")
+    play sound "entity.player.levelup" with volume 0.7 and pitch 1.2 to {_p}
+    play sound "entity.experience_orb.pickup" with volume 0.4 and pitch 1.6 to all players
+
+on place:
+    {-pe::tipo} is "colocar"
+    event-block is {-pe::item}
+    peSumar(player)
+
+on consume:
+    {-pe::tipo} is "comer"
+    event-item is {-pe::item}
+    peSumar(player)
+
+on death:
+    {-pe::tipo} is "matar"
+    attacker is a player
+    victim is not a player
+    victim is {-pe::entidad}
+    peSumar(attacker)
+
+on fishing:
+    {-pe::tipo} is "pescar"
+    fishing state is caught fish
+    peSumar(player)
+
+on join:
+    {-pe::barra} is set
+    add player to viewers of {-pe::barra}
+
+# ---------- Administración ----------
+command /primeroen [<text>] [<text>]:
+    aliases: /pe
+    permission: server.admin
+    trigger:
+        if arg-1 is "iniciar" or "start":
+            if {-pe::id} is set:
+                send "{@prefijo} <red>Ya hay un reto en curso. <gray>Usa <yellow>/primeroen stop<gray>."
+                stop
+            set {_tipo} to arg-2 ? "aleatorio"
+            if {_tipo} is not "aleatorio", "colocar", "comer", "matar" or "pescar":
+                send "{@prefijo} <red>Tipo inválido. <gray>Usa: <yellow>colocar, comer, matar, pescar"
+                stop
+            send "{@prefijo} <green>Reto lanzado."
+            peIniciar({_tipo})
+        else if arg-1 is "stop" or "cancelar":
+            if {-pe::id} is not set:
+                send "{@prefijo} <red>No hay ningún reto activo."
+                stop
+            set {_texto} to {-pe::texto}
+            peLimpiar()
+            peAnuncio("<#FFB347>El reto fue detenido por un administrador", "<#9EA3AE>Reto: <white>%{_texto}%")
+        else:
+            send "{@prefijo} <yellow>/primeroen iniciar [colocar|comer|matar|pescar] <dark_gray>» <gray>Lanza un reto"
+            send "{@prefijo} <yellow>/primeroen stop <dark_gray>» <gray>Detiene el reto actual"
